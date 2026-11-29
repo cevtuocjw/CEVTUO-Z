@@ -3,12 +3,12 @@
  "label": "Shopping",
  "notionId": "3dff24c4e01f496d86b5a7fb5b3b133b",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-11-27T14:50+08:00",
+ "updatedAt": "2026-11-29T13:43+08:00",
  "counts": {
   "days": 5,
-  "lines": 26,
+  "lines": 30,
   "hidden": 5,
-  "links": 3,
+  "links": 6,
   "images": 5,
   "skippedSubtrees": 0
  },
@@ -18,6 +18,45 @@
    "date": "2026-11-27",
    "title": "",
    "lines": [
+    {
+     "k": "paragraph",
+     "t": "BF11BYF03U 710",
+     "links": [
+      {
+       "t": "BF11BYF03U 710",
+       "href": "https://www.givenchy.com/int/en/givenchy-tape-earrings-in-metal-and-pearls/BF11BYF03U-710.html"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "富士新款便携机 (XQ3 / Mini X100)",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Fotorgear Campix Film-Inspired Digital Camera Deposit",
+     "links": [
+      {
+       "t": "Fotorgear Campix Film-Inspired Digital Camera Deposit",
+       "href": "https://www.fotorgear.com/products/campix-deposit?srsltid=AY6E963uBpG4NEeR_AwbwrEjldjIMZ5Ox-AS1MkD8n3dL8qukwZ_Ly3h",
+       "title": "Fotorgear Campix Film-Inspired Digital Camera Deposit",
+       "desc": "Fotorgear Campix is a Film-Inspired Digital Camera with a Waist-Level Viewfinder. Reserve Campix with a refundable $5 deposit and unlock up to $150 in savings. Limited-Edition Extras Extra 1-Year Warr"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "Esquisse Camera",
+     "links": [
+      {
+       "t": "Esquisse Camera",
+       "href": "https://esquisse.camera/",
+       "title": "Esquisse Camera",
+       "desc": "The carry-everywhere camera that moves you. A timeless carry-everywhere camera of exceptional quality, your constant companion in transforming every moment into a work of art."
+      }
+     ]
+    },
     {
      "k": "paragraph",
      "t": "国际牛仔行业专业展会 Denim Première Vision 日前宣布重大模式调整，从 2027 年起由一年两届改为年度单届举办，并且打破纯 B2B 边界，首次面向普通爱好者售票开放，本届主题定为“Indigoers, make some noise!”。",
@@ -42,8 +81,17 @@
     }
    ],
    "more": 0,
-   "images": [],
-   "imagesSeen": 0
+   "images": [
+    {
+     "src": "data/cnsr/img/42509462a4af816b8ecedb595baec918.jpg",
+     "caption": ""
+    },
+    {
+     "src": "data/cnsr/img/42509462a4af81a0a67feee60e00217e.jpg",
+     "caption": ""
+    }
+   ],
+   "imagesSeen": 2
   },
   {
    "id": "41f09462-a4af-8121-b33d-f9d12d9be900",
@@ -225,16 +273,7 @@
     }
    ],
    "more": 0,
-   "images": [
-    {
-     "src": "data/cnsr/img/41309462a4af81c29fb8d5c1bb3febac.jpg",
-     "caption": ""
-    },
-    {
-     "src": "data/cnsr/img/41309462a4af814692c6f3e4c83ccbea.jpg",
-     "caption": ""
-    }
-   ],
+   "images": [],
    "imagesSeen": 4
   }
  ]
