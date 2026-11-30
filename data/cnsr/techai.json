@@ -3,16 +3,53 @@
  "label": "TECH-AI",
  "notionId": "fc17863a1b8543c6ad0288dc80e3bb22",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-11-28T21:54+08:00",
+ "updatedAt": "2026-12-01T00:34+08:00",
  "counts": {
   "days": 5,
-  "lines": 24,
+  "lines": 25,
   "hidden": 18,
-  "links": 1,
+  "links": 2,
   "images": 0,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "42809462-a4af-8187-b27f-d882dd62f0f7",
+   "date": "2026-11-30",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "腾讯正式发布了一款名为Chatterfly 的 AI 原生语音助手，号称「能动口绝不动手」，首发支持 Windows、macOS、Android、iOS 四大平台，鸿蒙版也即将上线。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "蚂蚁百灵团队发布 Ming-Image-0.2-Design，开放了设计生图模型的权重，采用 MIT 许可证。模型面向商品主图、界面设计稿和空间效果图，团队称新版改进了复杂构图、光照和文字渲染。模型的扩散主干有 60 亿个参数。在团队引用的 11 月 25 日 Artificial Analysis 文生图榜单中，该模型位列当时开放权重模型首位。团队也给出了把生成的视觉设计交给 Ling-3.2-flash、进一步做成交互页面的用法。百灵此前已经发布可将设计图分成透明图层的模型。新一代图层工具可进一步拆分角色部件，供后续编辑或制作动画，团队计划另行开放这一版本的权重。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "张珊珊",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "AlterContacts: the AI client relationship assistant for advisors",
+     "links": [
+      {
+       "t": "AlterContacts: the AI client relationship assistant for advisors",
+       "href": "https://altercontacts.ai/",
+       "title": "AlterContacts: the AI client relationship assistant for advisors",
+       "desc": "A personal AI assistant for people whose business runs on client relationships. Talk to it after a meeting; it files what was said, notices who needs attention, and drafts the next move for you to app"
+      }
+     ]
+    }
+   ],
+   "more": 0,
+   "images": [],
+   "imagesSeen": 0
+  },
   {
    "id": "42109462-a4af-8181-8ca3-c89a26fb04c1",
    "date": "2026-11-23",
@@ -158,31 +195,6 @@
     {
      "k": "paragraph",
      "t": "2025年11月，张源创立了丘脑智能，成为目前国内唯一做AI多模态长记忆的公司。成立半年后，2026年5月，丘脑智能联合英伟达研究院、香港科技大学、香港中文大学发布全球首个多模态长记忆Benchmark——MEMLENS。在全球最大开源AI社区与模型平台Hugging Face AI中，MEMLENS在Daily Paper中跻身前三。",
-     "links": []
-    }
-   ],
-   "more": 0,
-   "images": [],
-   "imagesSeen": 0
-  },
-  {
-   "id": "40109462-a4af-81a6-9a2a-fea56af91c74",
-   "date": "2026-10-22",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "DeepSeek此次发布的并不是一套完整的推理技术栈。其文档提到，要构建完整的服务，还需要KV缓存系统、Prefill/Decode解耦，以及在数据并行副本之间进行负载均衡等功能，这些内容并未完全包含在此次开源项目中。不过，大部分核心的解耦功能已经实现",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "该框架是DeepSeek在面临美国尖端芯片出口限制下，确保大模型紧追美国顶尖AI模型的核心。推理框架负责管理模型如何使用计算资源来处理用户请求，其设计会影响延迟、吞吐量以及运行模型所需的硬件，因此是影响AI运营成本的重要因素",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "10月20日，DeepSeek宣布开源内部生产级推理框架DeepInfer。",
      "links": []
     }
    ],
