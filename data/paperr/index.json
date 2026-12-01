@@ -5,15 +5,15 @@
       "estFinishedAt": "2026-12-03",
       "highlights": 0,
       "id": "132",
-      "lastOpen": "2026-12-01T17:10+08:00",
+      "lastOpen": "2026-12-01T17:55+08:00",
       "notes": 0,
       "originalTitle": null,
       "pages": 163,
-      "progressPct": 42.331288343558285,
+      "progressPct": 43.558282208588956,
       "series": null,
       "title": "Cev2-12126",
-      "totalReadPages": 40,
-      "totalReadTime": 1151
+      "totalReadPages": 42,
+      "totalReadTime": 1202
     },
     {
       "authors": "cev",
@@ -1911,15 +1911,15 @@
     "estFinishedAt": "2026-12-03",
     "highlights": 0,
     "id": "132",
-    "lastOpen": "2026-12-01T17:10+08:00",
+    "lastOpen": "2026-12-01T17:55+08:00",
     "notes": 0,
     "originalTitle": null,
     "pages": 163,
-    "progressPct": 42.331288343558285,
+    "progressPct": 43.558282208588956,
     "series": null,
     "title": "Cev2-12126",
-    "totalReadPages": 40,
-    "totalReadTime": 1151
+    "totalReadPages": 42,
+    "totalReadTime": 1202
   },
   "daily": [
     {
@@ -2229,11 +2229,11 @@
     },
     {
       "d": "2026-12-01",
-      "p": 274,
-      "s": 9587
+      "p": 276,
+      "s": 9638
     }
   ],
-  "dataVersion": "8fba19303e03",
+  "dataVersion": "3b6c1a0bc74a",
   "hourly": [
     {
       "h": 0,
@@ -2305,7 +2305,7 @@
     },
     {
       "h": 17,
-      "s": 13988
+      "s": 14039
     },
     {
       "h": 18,
@@ -2351,15 +2351,15 @@
     },
     {
       "m": "2026-12",
-      "p": 274,
-      "s": 9587
+      "p": 276,
+      "s": 9638
     }
   ],
   "schemaVersion": 1,
   "totals": {
     "booksFinished": 4,
     "booksStarted": 127,
-    "pagesTurned": 9766,
-    "readSeconds": 259456
+    "pagesTurned": 9768,
+    "readSeconds": 259507
   }
 }
