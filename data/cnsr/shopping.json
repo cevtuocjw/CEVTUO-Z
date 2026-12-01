@@ -3,16 +3,141 @@
  "label": "Shopping",
  "notionId": "3dff24c4e01f496d86b5a7fb5b3b133b",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-11-29T13:43+08:00",
+ "updatedAt": "2026-12-01T17:16+08:00",
  "counts": {
   "days": 5,
-  "lines": 30,
-  "hidden": 5,
-  "links": 6,
+  "lines": 33,
+  "hidden": 65,
+  "links": 4,
   "images": 5,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "42909462-a4af-81c1-8eda-de361c1686a7",
+   "date": "2026-12-01",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "🌐 官方网站：initioparfums.com",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "市场表现：Initio 同样增长强劲，零售额同比增长 32%，达到近 2.2 亿美元，亚洲市场以 68% 的增幅领跑，而美洲是其第一大市场。线上销售增长尤为突出，增速达 44%。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Absolutes：强调原料的极致剂量。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Hedonist：关于触手可及的愉悦。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Black Gold Project：探索乌木的灵性维度。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Carnal Blends：核心系列，探索本能与诱惑。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "产品系列：品牌围绕不同意图构建了多个系列，包括：",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "香调风格：大胆、性感且具有概念性。品牌擅长使用高剂量的 Hedione（二氢茉莉酮酸甲酯） 等分子来放大感官体验，并探索如乌木（Oud） 等珍贵原料的灵性维度。其标志性的白色瓶身设计，也暗示了其风格上更偏向抽象、纯粹和现代。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "品牌哲学：Initio 的核心不在于简单地分类花香或木质调，而在于围绕特定的“意图”来构建香氛，例如吸引、愉悦、灵性。品牌尤其以其 “Carnal Blends”（肉欲系列） 闻名，该系列被描述为一种“嗅觉引爆器”，旨在放大身体吸引力，创造出亲密、甚至带有逾越感的香气。品牌将自己的产品称为 “个人香氛”（personal fragrances），强调其与使用者身体和情绪的互动。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Initio 创立于 2015 年，其名字在拉丁语中意为“开始、起源”。如果说 Parfums de Marly 是向外展现的奢华，那 Initio 就是向内探索的、关于本能与感官体验的实验。",
+     "links": []
+    }
+   ],
+   "more": 41,
+   "images": [],
+   "imagesSeen": 0
+  },
+  {
+   "id": "42809462-a4af-818e-844f-e56d7053be7e",
+   "date": "2026-11-30",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "Rapport London 手表收纳盒 10,000 – 13,000元",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "9,000至15,000元",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Dunhill（登喜路）Traveler系列公文包",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "重量仅639克",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "，展开是14.7英寸大屏，折叠后只有10.2英寸，",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "鸿蒙折叠电脑",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "这款产品很特别，它是一台",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "华为 MateBook Fold S 折叠电脑（14999元起）",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Beosound A9 (四代)",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Beosound Stage",
+     "links": []
+    }
+   ],
+   "more": 24,
+   "images": [
+    {
+     "src": "data/cnsr/img/42809462a4af816ea2b2ef93dfdb23a0.jpg",
+     "caption": ""
+    }
+   ],
+   "imagesSeen": 1
+  },
   {
    "id": "42509462-a4af-81e1-8a5b-ec09c0017e17",
    "date": "2026-11-27",
@@ -35,13 +160,11 @@
     },
     {
      "k": "paragraph",
-     "t": "Fotorgear Campix Film-Inspired Digital Camera Deposit",
+     "t": "campix deposit",
      "links": [
       {
-       "t": "Fotorgear Campix Film-Inspired Digital Camera Deposit",
-       "href": "https://www.fotorgear.com/products/campix-deposit?srsltid=AY6E963uBpG4NEeR_AwbwrEjldjIMZ5Ox-AS1MkD8n3dL8qukwZ_Ly3h",
-       "title": "Fotorgear Campix Film-Inspired Digital Camera Deposit",
-       "desc": "Fotorgear Campix is a Film-Inspired Digital Camera with a Waist-Level Viewfinder. Reserve Campix with a refundable $5 deposit and unlock up to $150 in savings. Limited-Edition Extras Extra 1-Year Warr"
+       "t": "campix deposit",
+       "href": "https://www.fotorgear.com/products/campix-deposit?srsltid=AY6E963uBpG4NEeR_AwbwrEjldjIMZ5Ox-AS1MkD8n3dL8qukwZ_Ly3h"
       }
      ]
     },
@@ -151,130 +274,6 @@
     }
    ],
    "imagesSeen": 2
-  },
-  {
-   "id": "41c09462-a4af-8164-a5f8-c8b27925b2be",
-   "date": "2026-11-18",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "2021年，伦敦时尚品牌孵化及分销公司 Tomorrow 收购了 Martine Rose 同名品牌60%的股权。交易还包含股权置换，让 Rose 获得 Tomorrow 的部分股份。双方当时希望借助公司的生产、销售与分销资源，进一步扩大品牌规模。2023年接受采访时，Rose 坦言独立经营始终充满不确定性，而 Tomorrow 的支持终于让她能够将更多精力放在创作上。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "2016年6月，Balenciaga 举办了品牌历史上首场独立男装时装秀（2017春夏男装系列）。为了寻找合适的宗教提花面料与蕾丝，Martine Rose 曾亲自前往巴黎一家为教廷供货的商家采购。尴尬的是，她当时穿着一件背后写有粗话的皮夹克，到了现场才发现接待她的竟然是修女，只好赶紧把外套脱下来。这段经历后来被她讲给时尚记者 Alexander Fury，颇有几分喜剧色彩，也让人看见这位伦敦设计师与传统奢侈品体系初次接触时的反差。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "11月17日，Amflow 官宣 UE Carbon 全球正式开售，高配的 UE Carbon Pro 同步开售。这也是Amflow推出的首款城市电动自行车，标志着品牌正式将产品线延伸至大众城市出行场景。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Dix Hectares",
-     "links": [
-      {
-       "t": "Dix Hectares",
-       "href": "https://dixhectares.com/en-eu?srsltid=AYCX9vJIKdRuPVo_5CbFNr7bg6DdmTjt7P7_9P1xzg80YI6jMKqWyk5o",
-       "title": "Dix Hectares",
-       "desc": "Dix Hectares offers exceptional skincare products that are 100% natural, grown on the bicentennial Grand Cru terroir of Château Montrose, and formulated in harmony with the seasons for radiant skin th"
-      }
-     ]
-    },
-    {
-     "k": "paragraph",
-     "t": "• Product Line: Includes seasonal facial serums, rich/gel creams, and cleansers (e.g., The Seasonal Serum, The Seasonal Cream, The Fertile Balm).",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "• Packaging: Designed in collaboration with Dorothée Meilichzon, featuring lightweight recycled glass, marbled bio-sourced Sulapac caps, and refillable bioresin capsules.",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "• Farming & Production: Uses regenerative agriculture, on-site laboratory research, and low-temperature extraction techniques (like ultrasonic extraction) for ingredients such as yarrow, germinated barley, comfrey, and clover.",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "• Concept: It offers biocyclic, 100% natural-origin skincare formulated to align with the changing seasons (such as separate targeted collections for Autumn–Winter and Spring–Summer).",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "• Origin: Cultivated and produced on a 10-hectare plot of land at the historic Château Montrose estate in Saint-Estèphe, Médoc (Bordeaux wine country), where plants are grown in rich soil unsuited for grapevines.",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Key Details",
-     "links": []
-    }
-   ],
-   "more": 5,
-   "images": [
-    {
-     "src": "data/cnsr/img/41c09462a4af811793fef3daf83c1a66.jpg",
-     "caption": ""
-    }
-   ],
-   "imagesSeen": 1
-  },
-  {
-   "id": "41309462-a4af-818c-bbe7-c776c03c92ee",
-   "date": "2026-11-09",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "近日，lululemon正式发布品牌首个GORE-TEX合作外套系列「Silent Type」，与GORE-TEX共同开发全新的高性能防护服装，一口气带来6款男女装单品，并将在日本BEAMS独家发售。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Home",
-     "links": [
-      {
-       "t": "Home",
-       "href": "https://www.jdwetherspoon.com/",
-       "title": "Home",
-       "desc": "Find your local Wetherspoon"
-      }
-     ]
-    },
-    {
-     "k": "paragraph",
-     "t": "2010 年 4 月，伯金到雅典参加第 11 届法语电影节，同时宣传专辑《Jane Birkin au Palace》。同一时间，冰岛南部的埃亚菲亚德拉火山喷发，火山灰压掉大半个欧洲空域，她原定飞美国与女儿夏洛特·甘斯布会合的行程作废。她改去雅典的朋友 Georgia 那里，把这只包留给了对方，在包的内侧写下那四行字，落款写着雅典",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "不牢靠而且慢的自动对焦表现”，直接列在缺点里",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Caira，号称“全球首款AI原生无反相机”。磁吸在iPhone背面，M4/3卡口可换镜头，内置高通骁龙和Google Edge TPU两块AI芯片",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "如果觉得戴着一个香水瓶太高调，韩国质感香氛品牌sujipmihak的「精油扩香（Portable Perfume）」则走更低调的路线。之前有一期我还专门介绍了这个品牌。外型像一支精致的复古金属口哨，长约8cm，里面放入专用石膏芯，再滴入香氛精油，让香气慢慢从石膏中散出🥰。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "泰国香氛品牌SUMMERSTUFF.MARINE联手珠宝品牌MORMORMOR推出的「Untoxiclet」香膏项链，是近期很有话题性的「香氛护身符」😸！",
-     "links": []
-    }
-   ],
-   "more": 0,
-   "images": [],
-   "imagesSeen": 4
   }
  ]
 }
