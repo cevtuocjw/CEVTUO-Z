@@ -3,16 +3,46 @@
  "label": "tech-learn",
  "notionId": "045f87789ebd4741a0059c898a9089d4",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-11-30T09:48+08:00",
+ "updatedAt": "2026-12-02T15:34+08:00",
  "counts": {
   "days": 5,
-  "lines": 22,
-  "hidden": 26,
+  "lines": 14,
+  "hidden": 4,
   "links": 0,
   "images": 0,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "42909462-a4af-811c-a411-de19681da777",
+   "date": "2026-12-01",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "依托RoboCore一体化智驾平台，DeepWay深向实现了L2与L4在同一技术架构上双向赋能，在数据、工程、研发、成本、效率等维度构筑系统性竞争壁垒，以“L2复用L4，L4反哺L2”驱动Robotruck持续迭代升级",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [],
+   "imagesSeen": 0
+  },
+  {
+   "id": "42809462-a4af-8175-8413-ce7172144530",
+   "date": "2026-11-30",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "三星电子近日在首尔研发园区向董事会演示了自研人形机器人原型，计划在明年 1 月的拉斯维加斯 CES 上首次公开展示。现场演示集中在全身动作控制，以及用机械手抓取和操作物品。韩国《先驱经济》报道称，三星将工厂需要的手部精细操作列为开发重点。原型机手指关节各有独立执行器，可以在掌中旋转物体，并调整抓握姿势。该项目由三星今年 7 月成立的机器人业务部门负责。",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [],
+   "imagesSeen": 0
+  },
   {
    "id": "42509462-a4af-81ce-930f-c3a137b9108a",
    "date": "2026-11-27",
@@ -99,75 +129,6 @@
      "links": []
     }
    ],
-   "more": 0,
-   "images": [],
-   "imagesSeen": 0
-  },
-  {
-   "id": "40209462-a4af-81aa-b806-f02a5bce8f60",
-   "date": "2026-10-23",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "Amadeus has been revealed as the supplier for biometric gates that will allow travellers returning to the UK to clear border checks using a completely contactless process. that skips showing a passport",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "总结一下：为 Camelot 添加“现场实时生成式 AI”风险远大于收益，没有必要。 但将 AI 作为演出前的智能编配助手，或作为可加载的 AI 插件来丰富它的音色与效果库，则是完全可行且富有前景的方向。这能让你在享受 Camelot 极致稳定性的同时，也能利用到 AI 的创造力。",
-     "links": []
-    },
-    {
-     "k": "numbered_list_item",
-     "t": "将 AI 用在“演出前”的准备环节：在 Camelot 之外，使用 AI 工具来帮助你规划 Setlist、设计音色搭配、生成或改编分轨（Stem），然后将最终确定的素材导入 Camelot 进行现场表演的编排。这是目前风险最低、收益最直接的 AI 应用方式。",
-     "links": []
-    },
-    {
-     "k": "bulleted_list_item",
-     "t": "智能混音/母带类：很多现代 AI 母带插件（如 iZotope Ozone 系列）都可以作为 VST 在 Camelot 中加载。",
-     "links": []
-    },
-    {
-     "k": "bulleted_list_item",
-     "t": "人声/音色类：类似 ACE Studio 的 AI 人声/乐器插件。",
-     "links": []
-    },
-    {
-     "k": "bulleted_list_item",
-     "t": "编曲/生成类：可以关注像 TapeOp Composer（AI 驱动的 MIDI 生成，集成在 Ableton Live 中）或 OBSIDIAN Neural（实时 AI 音乐生成插件）这类思路的插件，在 Camelot 里用来丰富你的音色库或生成背景织体。",
-     "links": []
-    },
-    {
-     "k": "numbered_list_item",
-     "t": "走“AI 插件宿主”的路线：这是最符合 Camelot 定位的做法。你可以寻找或开发AI 驱动的 VST/AU 插件，然后在 Camelot 中像使用任何普通插件一样加载它们。",
-     "links": []
-    },
-    {
-     "k": "numbered_list_item",
-     "t": "不要尝试修改 Camelot 本身：它是一个闭源商业软件，没有官方 API 支持 AI 深度集成。强行修改（尤其是使用破解版）风险极高，极不稳定。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "如果你真的想在 Camelot 生态里融入 AI，最稳妥、最能发挥其价值的路径是：",
-     "links": []
-    },
-    {
-     "k": "heading_3",
-     "t": "💎 给你的具体建议",
-     "links": []
-    }
-   ],
-   "more": 22,
-   "images": [],
-   "imagesSeen": 0
-  },
-  {
-   "id": "3ff09462-a4af-813a-9912-d42e2ff52c6b",
-   "date": "2026-10-20",
-   "title": "",
-   "lines": [],
    "more": 0,
    "images": [],
    "imagesSeen": 0
