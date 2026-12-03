@@ -3,16 +3,203 @@
  "label": "Learn",
  "notionId": "d6d5f4924b904e8c94ff4ab1a27c1af3",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-11-30T02:31+08:00",
+ "updatedAt": "2026-12-03T20:17+08:00",
  "counts": {
   "days": 5,
-  "lines": 21,
-  "hidden": 72,
-  "links": 2,
+  "lines": 41,
+  "hidden": 297,
+  "links": 3,
   "images": 0,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "42a09462-a4af-810d-af06-d39b4d7f87c2",
+   "date": "2026-12-02",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "AI superintelligence is about to make gold worthless, former OpenAI researcher says",
+     "links": [
+      {
+       "t": "AI superintelligence is about to make gold worthless, former OpenAI researcher says",
+       "href": "https://www.independent.co.uk/tech/ai-prediction-gold-real-estate-aschenbrenner-b3093812.html",
+       "title": "AI superintelligence is about to make gold worthless, former OpenAI researcher says",
+       "desc": "‘2027 might be the last year that feels vaguely normal,’ warns Leopold Aschenbrenner"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "一句话：方向可以当尾部风险讨论，结论不能当现实判断；黄金不会因为一篇投资者信就“无价值”，但AI对资产定价的长期冲击值得持续观察。",
+     "links": []
+    },
+    {
+     "k": "bulleted_list_item",
+     "t": "作为新闻标题：“make gold worthless”是夸张概括；原文说的是在小行星采矿和RSI成立的前提下，黄金的稀缺性价值可能崩溃。",
+     "links": []
+    },
+    {
+     "k": "bulleted_list_item",
+     "t": "作为投资预测：时间表过于激进，因果链太长，证据不足，不应作为基准情景。",
+     "links": []
+    },
+    {
+     "k": "bulleted_list_item",
+     "t": "作为思想实验：它提醒我们，AI+机器人+太空技术若同时突破，传统稀缺资产的定价逻辑可能被重写。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "这不是“黄金要归零”的可靠结论，而是一个关于AI尾部风险的极端情景推演。 更准确的解读是：",
+     "links": []
+    },
+    {
+     "k": "heading_3",
+     "t": "5. 结论：该怎么解读",
+     "links": []
+    },
+    {
+     "k": "bulleted_list_item",
+     "t": "主流商品策略师的看法相反：科技股若崩，投资者反而可能涌向黄金和房地产避险。",
+     "links": []
+    },
+    {
+     "k": "bulleted_list_item",
+     "t": "马斯克的回应很有代表性：“方向可能对，但投资决策的时机极其重要”。即使超级智能最终到来，提前几年押注错误时机也可能致命。",
+     "links": []
+    },
+    {
+     "k": "bulleted_list_item",
+     "t": "作者与Anthropic CEO的幕僚长结婚，报道也提到这一点；他预测Anthropic最赚钱，读者应把这层关系纳入判断。",
+     "links": []
+    }
+   ],
+   "more": 105,
+   "images": [],
+   "imagesSeen": 0
+  },
+  {
+   "id": "42909462-a4af-814d-8587-e0a3e2c8040f",
+   "date": "2026-12-01",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "所以银盐照片的本质是：图像由极细的金属银颗粒堆积而成，不是喷墨墨滴，也不是普通彩色打印。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "定影液洗去未反应的银盐，让图像稳定下来。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "显影液把潜影变成可见的金属银影像；",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "曝光后，受光区域形成潜影；",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "相纸或胶片上涂有卤化银感光乳剂；",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "🧪 简单原理",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "银盐照片（日语常写“銀塩写真”，英文 gelatin silver print，中文也叫明胶银盐照片）是传统摄影中最经典的一种黑白照片制作方式：用含有卤化银的感光材料记录影像，经过曝光、显影、定影，最终在相纸上留下由金属银颗粒构成的图像。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "1963年推出的 Virgule（逗号）鞋跟，是品牌“雕塑美学”的极致体现。它并非直立的鞋跟，而是向内弯曲，形如一个逗号，在视觉上营造出一种中空、失重的错觉，仿佛鞋跟脱离了地面",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "逗号跟（Virgule）：颠覆重力感知的雕塑",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "方扣最初被称为“朝圣方扣（Pilgrim Buckle）”，其灵感可追溯至18世纪的男鞋装饰。1965年，Roger Vivier 将一枚巨大的方形金属饰扣置于鞋头最前端，这在当时以精巧装饰为主流的女鞋设计中，是一种具有颠覆性的、近乎“叛逆”的革新。随着凯瑟琳·德纳芙在电影《白日美人》中穿着它亮相，这枚方扣迅速成为自由、自信的现代女性象征。该鞋款最初命名为 Belle du Jour，后为纪念创始人，方扣标志及相关系列被正式定名为 Belle Vivier。",
+     "links": []
+    }
+   ],
+   "more": 108,
+   "images": [],
+   "imagesSeen": 0
+  },
+  {
+   "id": "42809462-a4af-81bc-8f36-ff89ae6ad1f3",
+   "date": "2026-11-30",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "在F1语境下，“Yo-yo racing”描述的是一种车手之间位置频繁交替、反复超车的竞争状态，就像悠悠球（Yo-yo）一样上下往返",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Poundland（中文常称“一镑店”）是英国一家标志性的折扣零售连锁店，以“所有商品售价1英镑”的极简定价模式闻名。 不过，这个曾经的零售明星目前正深陷严重的财务危机，已进入破产托管程序",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "除了降糖，它还深刻影响着脂肪和蛋白质的代谢，是一种关键的“合成代谢”激素",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "胰岛素（Insulin）是由胰腺分泌的一种核心激素，它最主要的作用是调节血糖水平，是人体内唯一能直接降低血糖的激素。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "学术研究和专利文献都明确指出，半穿透反射型（Transflective）液晶显示装置可以采用VA模式。其原理是在每个像素内划分出透射区和反射区：透射区允许背光穿过，而反射区则利用环境光反射成像，从而兼顾暗室和户外两种场景。甚至有研究专门设计了用于反射式LCD的VA液晶结构，以提升响应速度和可视角度。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Christine and the Queens：在國際上享有盛誉的法国流行/电子音乐人，是Because Music厂牌的标志性艺人。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Jul：法国流媒体时代最成功的说唱歌手之一，连续多年是法国播放量最高的艺人，代表了马赛说唱的强大影响力。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Orelsan：法语说唱的标杆人物，在2026年仍然是各大音乐节的头牌，并签约了新厂牌RCA France。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Aya Nakamura：法国流行乐坛的绝对中心人物之一，2026年夏天的热单《Sexy Nana》（与La Rvfleuze合作）登顶了法国夏季收听榜榜首。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "在主流之外，独立场景保持着旺盛的创造力。从Cracki Records专注的合成器浪潮（Synthwave）和独立流行，到Délicieuse Musique旗下厂牌深耕的Chill、Deep House、Jazz House等电子子类型，再到一些新兴厂牌对都市、另类融合音乐的关注，都显示出法国地下场景的多样性。",
+     "links": []
+    }
+   ],
+   "more": 12,
+   "images": [],
+   "imagesSeen": 0
+  },
   {
    "id": "42309462-a4af-8131-b4d9-ee392de4173c",
    "date": "2026-11-25",
@@ -97,86 +284,6 @@
     }
    ],
    "more": 72,
-   "images": [],
-   "imagesSeen": 0
-  },
-  {
-   "id": "41e09462-a4af-8103-8271-ebfdbf4be470",
-   "date": "2026-11-20",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "它被广泛认为是将家用食物处理器（Food Processor） 引入家庭厨房的鼻祖，并以此为核心产品，在美国厨房小家电市场占据领导地位。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Cuisinart 本身是一个源自美国的知名厨具品牌，中文名为美膳雅",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "它描述的是一种视觉上丰盛、快要溢出来的状态。柯林斯词典给出的例句就是 “a brimming bowl of chicken soup”（一碗满溢的鸡汤）",
-     "links": []
-    }
-   ],
-   "more": 0,
-   "images": [],
-   "imagesSeen": 0
-  },
-  {
-   "id": "41c09462-a4af-81c4-ae83-fe399e505a0f",
-   "date": "2026-11-18",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "波特兰是北美最令人向往的户外运动城市，也是美国高科技人才聚集地，培育出“硅林”。英特尔把6座芯片厂放在这里，耐克、哥伦比亚总部在这里，阿迪达斯北美总部也在这里。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "很多人觉得这些只能作为城市的B面，无法成为A面。但波特兰恰恰通过B面改变了A面。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "波特兰主打“生活即户外，户外即生活”，通过细密路网与步行系统，将森林、山地、河谷串联。波特兰的每条路要么通向户外，要么本身就是户外。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "dark green sequins, which shimmered subtly in the light",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "美国生物制药公司SELLAS公布其实验性癌症疫苗后期临床试验积极结果。数据显示，该疫苗可使急性髓系白血病患者的死亡风险降低41%，患者中位总生存期达24个月。受此消息提振，当地时间11月17日，SELLAS股价盘中一度暴涨超233%",
-     "links": []
-    }
-   ],
-   "more": 0,
-   "images": [],
-   "imagesSeen": 0
-  },
-  {
-   "id": "41309462-a4af-818c-906c-dab84e543f7e",
-   "date": "2026-11-09",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "在驾驶语境中：指紧贴前车的司机：这可能是最常见的用法之一。“Bar”在这里可能指道路或场所，而“humper”源于动词“hump”，有“紧贴、尾随”的意味。类似的说法是 “bumper humper”，专门用来形容在红灯前紧贴着你的车尾，或在高速上跟车过近的讨厌司机。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "，Iodine（碘） 是一种必需的微量元素",
-     "links": []
-    }
-   ],
-   "more": 0,
    "images": [],
    "imagesSeen": 0
   }
