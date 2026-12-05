@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T10:15+08:00",
+ "generatedAt": "2026-12-05T22:00+08:00",
  "sources": [
   {
    "key": "shopping",
@@ -21,12 +21,12 @@
    "label": "Learn",
    "path": "data/cnsr/learn.json",
    "window": "最近 5 个 @日期",
-   "updatedAt": "2026-12-03T20:17+08:00",
+   "updatedAt": "2026-12-05T22:00+08:00",
    "counts": {
     "days": 5,
-    "lines": 41,
-    "hidden": 297,
-    "links": 3,
+    "lines": 32,
+    "hidden": 225,
+    "links": 2,
     "images": 0,
     "skippedSubtrees": 0
    }
