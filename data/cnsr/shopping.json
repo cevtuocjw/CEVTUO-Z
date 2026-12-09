@@ -3,16 +3,31 @@
  "label": "Shopping",
  "notionId": "3dff24c4e01f496d86b5a7fb5b3b133b",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-12-07T09:44+08:00",
+ "updatedAt": "2026-12-09T17:47+08:00",
  "counts": {
   "days": 5,
-  "lines": 42,
+  "lines": 38,
   "hidden": 77,
   "links": 7,
   "images": 4,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "43009462-a4af-8109-893e-d0caed8f35e1",
+   "date": "2026-12-08",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "意大利户外品牌 Gramicci",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [],
+   "imagesSeen": 0
+  },
   {
    "id": "42a09462-a4af-812a-85dd-e22ad496c720",
    "date": "2026-12-02",
@@ -299,41 +314,6 @@
     }
    ],
    "imagesSeen": 2
-  },
-  {
-   "id": "41f09462-a4af-8121-b33d-f9d12d9be900",
-   "date": "2026-11-21",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "如今，哈维兰是少有的仍保持100%在利摩日生产的瓷器品牌之一，这本身就是其品质与纯正法国血统的保证。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "品牌的一个关键转折点是，David Haviland不满当时利摩日白瓷需送往巴黎装饰的传统模式，于是在当地开设装饰学校，自行设计符合美国市场审美的餐具，并首次将生产与装饰集中于同一工厂完成。这一革新奠定了哈维兰日后发展的基础。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "哈维兰的故事始于一位美国陶艺家 David Haviland。为了寻找更优质的瓷器，他于1842年从纽约迁至法国利摩日，并在此建立了自己的工厂。利摩日地区盛产高品质的高岭土，为制造顶级瓷器提供了绝佳条件。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "🏺 品牌核心：诞生于利摩日的法国奢华瓷器",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "哈维兰（Haviland）是法国顶级瓷器品牌，与利摩日（Limoges）的瓷器史紧密相连。它自1842年创立以来，一直是奢华餐桌艺术的代表，以精湛的手工技艺和深厚的艺术底蕴闻名。",
-     "links": []
-    }
-   ],
-   "more": 0,
-   "images": [],
-   "imagesSeen": 0
   }
  ]
 }
