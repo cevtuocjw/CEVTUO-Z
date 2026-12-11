@@ -3,16 +3,31 @@
  "label": "Learn",
  "notionId": "d6d5f4924b904e8c94ff4ab1a27c1af3",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-12-08T00:40+08:00",
+ "updatedAt": "2026-12-11T21:47+08:00",
  "counts": {
   "days": 5,
   "lines": 32,
   "hidden": 225,
-  "links": 2,
+  "links": 1,
   "images": 0,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "43209462-a4af-8180-86a7-c0f3e42d69ff",
+   "date": "2026-12-10",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "JCB是一家工程机械制造公司，以发明挖掘装载机（Backhoe Loader）而闻名于世",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [],
+   "imagesSeen": 0
+  },
   {
    "id": "42c09462-a4af-81fa-a216-f2463f6cc5e4",
    "date": "2026-12-04",
@@ -212,28 +227,6 @@
     }
    ],
    "more": 12,
-   "images": [],
-   "imagesSeen": 0
-  },
-  {
-   "id": "42309462-a4af-8131-b4d9-ee392de4173c",
-   "date": "2026-11-25",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "Levent Alpöge",
-     "links": [
-      {
-       "t": "Levent Alpöge",
-       "href": "https://alpo.ge/",
-       "title": "Levent Alpöge",
-       "desc": ""
-      }
-     ]
-    }
-   ],
-   "more": 0,
    "images": [],
    "imagesSeen": 0
   }
