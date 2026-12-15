@@ -3,16 +3,91 @@
  "label": "Shopping",
  "notionId": "3dff24c4e01f496d86b5a7fb5b3b133b",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-12-13T09:48+08:00",
+ "updatedAt": "2026-12-15T15:20+08:00",
  "counts": {
   "days": 5,
-  "lines": 38,
-  "hidden": 77,
-  "links": 7,
-  "images": 4,
+  "lines": 32,
+  "hidden": 60,
+  "links": 3,
+  "images": 1,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "43709462-a4af-8107-a6bd-f803fc5c33c4",
+   "date": "2026-12-15",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "山姆一款399元的“抗炎三件套”走红：巴西莓粉、甜菜根粉、卡姆果粉被网友归入抗炎饮食清单。但该品牌的官方介绍从未出现“抗炎”二字，且学界对“抗炎饮食”亦无定论。‌‌",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [],
+   "imagesSeen": 0
+  },
+  {
+   "id": "43609462-a4af-8195-87ba-f2a7e4e86f74",
+   "date": "2026-12-14",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "所以，MossCode 并不是摄影领域的选项，但它和 SIGMA BF 一样，属于那种不按常理出牌、试图用独特设计哲学解决具体问题的产品。如果你对“模块化”和“形态自由”这个概念本身有共鸣，它或许是一个值得留意的跨界存在。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "你之前一直在寻找“好看、好玩、有逼格”且形态独特的设备。MossCode Phi 的吸引力，不在于传统意义上的“好看”（它本质是一块运动手表），而在于它“好玩”的模块化交互和解决问题的巧思。把表头拆下来当码表、只戴手环睡觉，这种根据场景自由变换形态的体验，本身就带有一种“极客玩具”的趣味和先锋感。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "💎 和你的兴趣点的联系",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "它定位在专业运动手表（如佳明）和无屏健康手环（如 WHOOP）之间的空白地带，目标用户是跑步、骑行等耐力运动爱好者，以及关注自身健康数据的人群。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "根据目前的信息，MossCode Phi 计划在 2027 年第一季度正式在海外市场开启交付。产品由立讯精密负责生产制造。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "📅 上市与定位",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "两个模块合体后，整机可以达到 IP68 级防水。这意味着它试图用一套硬件，覆盖从“全天候健康恢复”到“高强度运动记录”的完整场景，让数据不再割裂在不同的设备和 App 里。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "可拆卸表头（Dial）：负责交互和实时运动表现显示。需要看数据时，将它扣合在手环上，就变成了一台完整的运动手表，查看配速、功率等。更特别的是，骑行时你可以把表头单独取下，安装在自行车把上充当码表，手腕上的手环则继续监测身体数据。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "无屏手环（Band）：负责全天候、无感的生理数据采集。你可以只戴着它睡觉、日常通勤，它像一条普通手环一样隐形，持续记录心率、HRV、睡眠等基础数据。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Phi 将一套完整的智能手表系统拆分为两个可以独立工作的模块，官方称之为 MagShift™ 架构：",
+     "links": []
+    }
+   ],
+   "more": 7,
+   "images": [],
+   "imagesSeen": 0
+  },
   {
    "id": "43009462-a4af-8109-893e-d0caed8f35e1",
    "date": "2026-12-08",
@@ -171,149 +246,6 @@
    "more": 43,
    "images": [],
    "imagesSeen": 0
-  },
-  {
-   "id": "42809462-a4af-818e-844f-e56d7053be7e",
-   "date": "2026-11-30",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "Rapport London 手表收纳盒 10,000 – 13,000元",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "9,000至15,000元",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Dunhill（登喜路）Traveler系列公文包",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "重量仅639克",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "，展开是14.7英寸大屏，折叠后只有10.2英寸，",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "鸿蒙折叠电脑",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "这款产品很特别，它是一台",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "华为 MateBook Fold S 折叠电脑（14999元起）",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Beosound A9 (四代)",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Beosound Stage",
-     "links": []
-    }
-   ],
-   "more": 24,
-   "images": [
-    {
-     "src": "data/cnsr/img/42809462a4af816ea2b2ef93dfdb23a0.jpg",
-     "caption": ""
-    }
-   ],
-   "imagesSeen": 1
-  },
-  {
-   "id": "42509462-a4af-81e1-8a5b-ec09c0017e17",
-   "date": "2026-11-27",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "BF11BYF03U 710",
-     "links": [
-      {
-       "t": "BF11BYF03U 710",
-       "href": "https://www.givenchy.com/int/en/givenchy-tape-earrings-in-metal-and-pearls/BF11BYF03U-710.html"
-      }
-     ]
-    },
-    {
-     "k": "paragraph",
-     "t": "富士新款便携机 (XQ3 / Mini X100)",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "campix deposit",
-     "links": [
-      {
-       "t": "campix deposit",
-       "href": "https://www.fotorgear.com/products/campix-deposit?srsltid=AY6E963uBpG4NEeR_AwbwrEjldjIMZ5Ox-AS1MkD8n3dL8qukwZ_Ly3h"
-      }
-     ]
-    },
-    {
-     "k": "paragraph",
-     "t": "Esquisse Camera",
-     "links": [
-      {
-       "t": "Esquisse Camera",
-       "href": "https://esquisse.camera/",
-       "title": "Esquisse Camera",
-       "desc": "The carry-everywhere camera that moves you. A timeless carry-everywhere camera of exceptional quality, your constant companion in transforming every moment into a work of art."
-      }
-     ]
-    },
-    {
-     "k": "paragraph",
-     "t": "国际牛仔行业专业展会 Denim Première Vision 日前宣布重大模式调整，从 2027 年起由一年两届改为年度单届举办，并且打破纯 B2B 边界，首次面向普通爱好者售票开放，本届主题定为“Indigoers, make some noise!”。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Studio Nicholson",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Gentle Monster 国际官方网站",
-     "links": [
-      {
-       "t": "Gentle Monster 国际官方网站",
-       "href": "https://www.gentlemonster.com/int/zh-CN/intelligent-eyewear/user-guide",
-       "title": "Gentle Monster 国际官方网站",
-       "desc": "在 Gentle Monster 国际官方网站查看最新合作系列和各款眼镜，包括不同款式的太阳镜和眼镜。"
-      }
-     ]
-    }
-   ],
-   "more": 0,
-   "images": [
-    {
-     "src": "data/cnsr/img/42509462a4af816b8ecedb595baec918.jpg",
-     "caption": ""
-    },
-    {
-     "src": "data/cnsr/img/42509462a4af81a0a67feee60e00217e.jpg",
-     "caption": ""
-    }
-   ],
-   "imagesSeen": 2
   }
  ]
 }
