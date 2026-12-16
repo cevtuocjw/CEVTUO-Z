@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T12:39+08:00",
+ "generatedAt": "2026-12-16T23:48+08:00",
  "sources": [
   {
    "key": "shopping",
@@ -51,12 +51,12 @@
    "label": "TECH-AI",
    "path": "data/cnsr/techai.json",
    "window": "最近 5 个 @日期",
-   "updatedAt": "2026-12-11T04:35+08:00",
+   "updatedAt": "2026-12-16T23:48+08:00",
    "counts": {
     "days": 5,
-    "lines": 26,
-    "hidden": 56,
-    "links": 2,
+    "lines": 41,
+    "hidden": 93,
+    "links": 1,
     "images": 0,
     "skippedSubtrees": 0
    }
