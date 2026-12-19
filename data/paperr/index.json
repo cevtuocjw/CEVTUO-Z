@@ -2,18 +2,18 @@
   "books": [
     {
       "authors": "cev",
-      "estFinishedAt": "2026-12-25",
+      "estFinishedAt": "2026-12-24",
       "highlights": 0,
       "id": "148",
-      "lastOpen": "2026-12-19T16:41+08:00",
+      "lastOpen": "2026-12-19T17:07+08:00",
       "notes": 0,
       "originalTitle": null,
       "pages": 580,
-      "progressPct": 59.310344827586206,
+      "progressPct": 68.44827586206897,
       "series": null,
       "title": "Cev3-ny121626",
-      "totalReadPages": 123,
-      "totalReadTime": 2659
+      "totalReadPages": 158,
+      "totalReadTime": 3497
     },
     {
       "authors": "cev",
@@ -122,7 +122,7 @@
     },
     {
       "authors": "cev",
-      "estFinishedAt": "2026-12-23",
+      "estFinishedAt": "2026-12-22",
       "highlights": 0,
       "id": "142",
       "lastOpen": "2026-12-15T14:13+08:00",
@@ -392,7 +392,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2026-12-24",
+      "estFinishedAt": "2026-12-23",
       "highlights": 0,
       "id": "124",
       "lastOpen": "2026-11-20T16:02+08:00",
@@ -602,7 +602,7 @@
     },
     {
       "authors": "cev",
-      "estFinishedAt": "2026-12-21",
+      "estFinishedAt": "2026-12-20",
       "highlights": 0,
       "id": "110",
       "lastOpen": "2026-11-06T11:51+08:00",
@@ -752,7 +752,7 @@
     },
     {
       "authors": "N/A",
-      "estFinishedAt": "2026-12-21",
+      "estFinishedAt": "2026-12-20",
       "highlights": 0,
       "id": "100",
       "lastOpen": "2026-11-01T19:38+08:00",
@@ -1322,7 +1322,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2026-12-21",
+      "estFinishedAt": "2026-12-20",
       "highlights": 0,
       "id": "62",
       "lastOpen": "2026-10-10T20:13+08:00",
@@ -1457,7 +1457,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2026-12-21",
+      "estFinishedAt": "2026-12-20",
       "highlights": 0,
       "id": "53",
       "lastOpen": "2026-10-02T07:37+08:00",
@@ -1503,18 +1503,18 @@
   ],
   "current": {
     "authors": "cev",
-    "estFinishedAt": "2026-12-25",
+    "estFinishedAt": "2026-12-24",
     "highlights": 0,
     "id": "148",
-    "lastOpen": "2026-12-19T16:41+08:00",
+    "lastOpen": "2026-12-19T17:07+08:00",
     "notes": 0,
     "originalTitle": null,
     "pages": 580,
-    "progressPct": 59.310344827586206,
+    "progressPct": 68.44827586206897,
     "series": null,
     "title": "Cev3-ny121626",
-    "totalReadPages": 123,
-    "totalReadTime": 2659
+    "totalReadPages": 158,
+    "totalReadTime": 3497
   },
   "daily": [
     {
@@ -1869,11 +1869,11 @@
     },
     {
       "d": "2026-12-19",
-      "p": 150,
-      "s": 2891
+      "p": 186,
+      "s": 3729
     }
   ],
-  "dataVersion": "c45d20a582c8",
+  "dataVersion": "fb026f599cf7",
   "hourly": [
     {
       "h": 0,
@@ -1941,11 +1941,11 @@
     },
     {
       "h": 16,
-      "s": 29931
+      "s": 30497
     },
     {
       "h": 17,
-      "s": 21243
+      "s": 21515
     },
     {
       "h": 18,
@@ -1991,15 +1991,15 @@
     },
     {
       "m": "2026-12",
-      "p": 1612,
-      "s": 48726
+      "p": 1648,
+      "s": 49564
     }
   ],
   "schemaVersion": 1,
   "totals": {
     "booksFinished": 1,
     "booksStarted": 100,
-    "pagesTurned": 7952,
-    "readSeconds": 222865
+    "pagesTurned": 7987,
+    "readSeconds": 223703
   }
 }
