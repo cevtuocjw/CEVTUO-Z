@@ -3,16 +3,61 @@
  "label": "Shopping",
  "notionId": "3dff24c4e01f496d86b5a7fb5b3b133b",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-12-17T09:17+08:00",
+ "updatedAt": "2026-12-19T11:56+08:00",
  "counts": {
   "days": 5,
-  "lines": 41,
-  "hidden": 61,
-  "links": 4,
+  "lines": 37,
+  "hidden": 51,
+  "links": 3,
   "images": 3,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "43909462-a4af-8163-88a0-ec9168c5d92d",
+   "date": "2026-12-17",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "et vous vintage",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "LIT Tiny Retro Camer",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "宝洁正在回到美妆并购的牌桌上。12月16日，宝洁在官网披露计划收购美国皮肤学级功效品牌DRMTLGY",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "伦敦限定Avestan",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "clinique la prairie 瑞泊妮",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "BetterBe",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [
+    {
+     "src": "data/cnsr/img/43909462a4af81e1bff0f72001c6e788.jpg",
+     "caption": ""
+    }
+   ],
+   "imagesSeen": 1
+  },
   {
    "id": "43809462-a4af-81a6-8879-c1663039af41",
    "date": "2026-12-16",
@@ -237,78 +282,6 @@
    "more": 0,
    "images": [],
    "imagesSeen": 0
-  },
-  {
-   "id": "42a09462-a4af-812a-85dd-e22ad496c720",
-   "date": "2026-12-02",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "韩国女装品牌 CERRIC",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "vue-i18n",
-     "links": [
-      {
-       "t": "vue-i18n",
-       "href": "https://cn.soocas.com/site/#/",
-       "title": "vue-i18n",
-       "desc": "深圳素士科技股份有限公司 于2016年初获得了小米科技及顺为资本的联合投资，成为小米生态链的唯一一家聚焦于个人健康护理消费电子产品的公司。其第一款产品小米素士声波电动牙刷Soocas X3已在2016年7月正式众筹发售。"
-      }
-     ]
-    },
-    {
-     "k": "paragraph",
-     "t": "寻味深圳】——Stone Sal 言盐",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Alexander McQueen 日前宣布任命意大利设计师 Virginia Burlina 为新任创意总监，自2026年12月2日起正式履职",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Loro Piana 年度羊绒大奖（Cashmere of the Year Award）第 11 届颁奖典礼于 2026 年 11 月 10 日在纽约 Brant Foundation 举行，表彰了来自中国内蒙古鄂尔多斯鄂托克旗的三对牧民夫妇在 2025 产季取得的羊绒细度成就",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "AI珠宝设计工具（如Meshy）或CAD软件生成模型，导出为STL格式。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "这是工业级制造方式，直接使用高功率激光在金属粉末床上逐层熔化成型。虽然SnowPod等桌面级SLM设备正在努力将金属打印“搬出工厂”，但其设备成本、安全要求和操作复杂性目前仍远超普通家庭范畴。对个人用户而言，最明智的方式是将设计好的3D文件发送给专业的金属3D打印服务商（如JLC3DP等）进行代工。这是获得功能性金属件最高效、成本最可控的方式。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "路径三：直接金属3D打印（SLM/DMLS）——专业服务",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "适合人群：预算充足，对金属3D打印全流程有浓厚兴趣，且愿意投入大量时间学习材料科学和后处理工艺的硬核玩家或工程人员。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "家用可行性与挑战：低。虽然已有像SnowPod这样的桌面级金属打印机出现，可使用316L不锈钢粉末并专注于小件精细打印（激光光斑仅40µm），但其配套的专用烧结炉成本高达1万至3万美元，且伴随安全和气体处理问题。此外，DIY烧结的零件在密度和收缩控制上，与工业级设备差距明显。",
-     "links": []
-    }
-   ],
-   "more": 10,
-   "images": [
-    {
-     "src": "data/cnsr/img/42a09462a4af810281d3e4e16200c9f5.jpg",
-     "caption": ""
-    }
-   ],
-   "imagesSeen": 1
   }
  ]
 }
