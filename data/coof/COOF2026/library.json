@@ -1,8 +1,31 @@
 {
   "collection": "COOF2026",
-  "dataVersion": "493f9a0ef4b3",
+  "dataVersion": "918efe9cd821",
   "schemaVersion": 1,
   "titles": [
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "加拿大",
+        "匈牙利"
+      ],
+      "director": [],
+      "genres": [
+        "剧情"
+      ],
+      "id": "43b09462-a4af-81bb-97b4-fef2d09e6925",
+      "mediaType": "影",
+      "note": null,
+      "order": 181,
+      "poster": "data/coof/posters/43b09462-a4af-81bb-97b4-fef2d09e6925.jpg",
+      "rating": null,
+      "runtimeMin": 91,
+      "status": "watched",
+      "title": "蓝鹭 Blue Heron",
+      "watchedAt": "2026-12-19",
+      "year": 2025
+    },
     {
       "cast": [],
       "collection": "COOF2026",
