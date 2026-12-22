@@ -3,16 +3,53 @@
  "label": "TECH-AI",
  "notionId": "fc17863a1b8543c6ad0288dc80e3bb22",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-12-21T03:03+08:00",
+ "updatedAt": "2026-12-23T01:24+08:00",
  "counts": {
   "days": 5,
-  "lines": 41,
-  "hidden": 93,
+  "lines": 32,
+  "hidden": 55,
   "links": 1,
   "images": 0,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "43e09462-a4af-81ef-be29-f3a8717d084f",
+   "date": "2026-12-22",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "推出 OpenAI Voyager",
+     "links": [
+      {
+       "t": "推出 OpenAI Voyager",
+       "href": "https://openai.com/zh-Hans-CN/index/voyager/",
+       "title": "推出 OpenAI Voyager",
+       "desc": "OpenAI Voyager 是一项全新计划，让企业和研究人员能够率先使用实现重大跃升的 AI 能力，解决长期难题，取得以往无法实现的成果。"
+      }
+     ]
+    }
+   ],
+   "more": 0,
+   "images": [],
+   "imagesSeen": 0
+  },
+  {
+   "id": "43d09462-a4af-81e9-97b3-e590a991b91f",
+   "date": "2026-12-21",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "Pomelo的AI设计工具",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [],
+   "imagesSeen": 0
+  },
   {
    "id": "43809462-a4af-81ed-8e41-e1bf47e2f19f",
    "date": "2026-12-16",
@@ -190,88 +227,6 @@
     }
    ],
    "more": 13,
-   "images": [],
-   "imagesSeen": 0
-  },
-  {
-   "id": "42a09462-a4af-81f8-98eb-f39671dee94c",
-   "date": "2026-12-02",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。同一场会上，伯克利和英伟达展示了 GaP 框架，用多个智能体把独立技能组装成可执行的机器人程序；英伟达新发布的 GR00T 2 也开放了 API，专门供上层推理模型调度技能。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "对话 iLands 唐垲鑫：别人在做 Agent 社交网络，我们在做一个 Agent 经济体",
-     "links": [
-      {
-       "t": "对话 iLands 唐垲鑫：别人在做 Agent 社交网络，我们在做一个 Agent 经济体",
-       "href": "https://mp.weixin.qq.com/s/D_bDrNcHUs_GKwhoUbALYg",
-       "title": "对话 iLands 唐垲鑫：别人在做 Agent 社交网络，我们在做一个 Agent 经济体",
-       "desc": "没有主体性，A2A 社交就是个伪命题"
-      }
-     ]
-    },
-    {
-     "k": "paragraph",
-     "t": "所以，从蚁群到机器人集群，再到iLands这样的AI社会模拟，“Swarm”描述的始终是同一种底层逻辑：简单的个体，局部的互动，以及由此生成的、无法简单预测的集体结果。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "iLands上的数万个iLander，正是被置于一个共享环境中的自主智能体群体。它们没有中央调度，各自为了赚取Token“生存”而行动，通过与平台环境和其他Agent的局部互动，最终涌现出了创始人可能都未曾预设的复杂集体现象——包括互助、投机，以及引发巨大争议的、为求生存而向人类发送垃圾信息的“群体性Spam行为”。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "你之前了解的 iLands.ai，可以看作是“Swarm”概念在社会与行为层面的一次激进实验。",
-     "links": []
-    },
-    {
-     "k": "heading_3",
-     "t": "💎 与你之前关注的iLands的联系",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "其核心特征是去中心化和鲁棒性。系统不依赖任何单个“关键”机器人，即使部分个体失效或离线，整个集群依然能继续运作。这种设计非常适合需要高容错性、可扩展性的任务，如区域覆盖、极端环境探测等。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "当Swarm的概念应用于物理世界，就产生了集群机器人（Swarm Robotics）。它指的是协调控制大量相对简单的物理机器人，让它们通过局部感知和通信，共同完成复杂任务。",
-     "links": []
-    },
-    {
-     "k": "heading_3",
-     "t": "🤖 物理实现：集群机器人",
-     "links": []
-    },
-    {
-     "k": "bulleted_list_item",
-     "t": "作为一种架构的“Swarms”：除了指代一类系统，也存在名为“swarms”的具体开发框架。它提供了一种“混合智能体（MixtureOfAgents）”的架构，让多个智能体分层并行工作，最后由一个“聚合器”智能体来汇总和提炼它们的回答，从而获得更全面的分析结果。",
-     "links": []
-    }
-   ],
-   "more": 38,
-   "images": [],
-   "imagesSeen": 0
-  },
-  {
-   "id": "42909462-a4af-810d-a071-fea0b3e24952",
-   "date": "2026-12-01",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "Anthropic公布Claude在后量子密码领域四项理论突破，它找到攻破结构化格难题的量子算法，不过该算法现阶段难以实际应用。同时Claude夯实了非结构化格密码理论基础。专家建议加快后量子加密迁移、重视非结构化格方案",
-     "links": []
-    }
-   ],
-   "more": 0,
    "images": [],
    "imagesSeen": 0
   }
