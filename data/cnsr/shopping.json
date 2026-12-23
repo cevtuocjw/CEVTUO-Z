@@ -3,16 +3,63 @@
  "label": "Shopping",
  "notionId": "3dff24c4e01f496d86b5a7fb5b3b133b",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-12-21T12:02+08:00",
+ "updatedAt": "2026-12-23T08:10+08:00",
  "counts": {
   "days": 5,
-  "lines": 37,
+  "lines": 42,
   "hidden": 51,
-  "links": 3,
+  "links": 4,
   "images": 3,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "43e09462-a4af-811a-a280-d6b4dde05c1b",
+   "date": "2026-12-22",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "• Where to browse/shop: Visit the ANTEPRIMA official site for collections and brand stories, or the ANTEPRIMA Official eShop for wirebags, shoulder/crossbody styles, and seasonal pieces.",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "• Signature pieces: The Wirebag (first released in 1998), crafted from lightweight hand-knit wire and high-tech materials, plus seasonal bags, charms, and apparel.",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "• Overview: Founded and creatively directed by Izumi Ogino, blending Italian roots with Japanese sensibility and minimalist knitwear.",
+     "links": []
+    },
+    {
+     "k": "numbered_list_item",
+     "t": "ANTEPRIMA (Fashion Brand)",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Anteprima most commonly refers to an Italian luxury fashion label famous for its hand-knit Wirebag (also meaning \"preview\" in Italian), though it's also the name of a well-known rustic Italian restaurant in Chicago.",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "ANTEPRIMA",
+     "links": [
+      {
+       "t": "ANTEPRIMA",
+       "href": "https://en.anteprima.com/",
+       "title": "ANTEPRIMA",
+       "desc": "Enter the world of Italian luxury brand ANTEPRIMA. View the latest collection - leather bags, accessories, our signature wirebag."
+      }
+     ]
+    }
+   ],
+   "more": 0,
+   "images": [],
+   "imagesSeen": 0
+  },
   {
    "id": "43909462-a4af-8163-88a0-ec9168c5d92d",
    "date": "2026-12-17",
@@ -265,21 +312,6 @@
     }
    ],
    "more": 7,
-   "images": [],
-   "imagesSeen": 0
-  },
-  {
-   "id": "43009462-a4af-8109-893e-d0caed8f35e1",
-   "date": "2026-12-08",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "意大利户外品牌 Gramicci",
-     "links": []
-    }
-   ],
-   "more": 0,
    "images": [],
    "imagesSeen": 0
   }
