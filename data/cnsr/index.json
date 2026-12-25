@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-24T20:12+08:00",
+ "generatedAt": "2026-12-25T12:44+08:00",
  "sources": [
   {
    "key": "shopping",
    "label": "Shopping",
    "path": "data/cnsr/shopping.json",
    "window": "最近 5 个 @日期",
-   "updatedAt": "2026-12-23T08:10+08:00",
+   "updatedAt": "2026-12-25T12:44+08:00",
    "counts": {
     "days": 5,
-    "lines": 42,
-    "hidden": 51,
+    "lines": 34,
+    "hidden": 44,
     "links": 4,
     "images": 3,
     "skippedSubtrees": 0
