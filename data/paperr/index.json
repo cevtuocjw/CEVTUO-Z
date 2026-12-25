@@ -4,6 +4,21 @@
       "authors": "cev",
       "estFinishedAt": "2026-12-27",
       "highlights": 0,
+      "id": "158",
+      "lastOpen": "2026-12-25T17:31+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 285,
+      "progressPct": 11.228070175438596,
+      "series": null,
+      "title": "Cev4cwc-122526",
+      "totalReadPages": 20,
+      "totalReadTime": 687
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
       "id": "157",
       "lastOpen": "2026-12-25T17:12+08:00",
       "notes": 0,
@@ -1277,7 +1292,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2026-12-28",
+      "estFinishedAt": "2026-12-27",
       "highlights": 0,
       "id": "72",
       "lastOpen": "2026-10-14T09:52+08:00",
@@ -1484,37 +1499,22 @@
       "title": "news34 (WORLD · 2026-10-05)",
       "totalReadPages": 22,
       "totalReadTime": 462
-    },
-    {
-      "authors": "cjw",
-      "estFinishedAt": "2026-12-26",
-      "highlights": 0,
-      "id": "58",
-      "lastOpen": "2026-10-10T16:46+08:00",
-      "notes": 0,
-      "originalTitle": "COUNTRY · 2026-10-05",
-      "pages": 23,
-      "progressPct": 56.52173913043478,
-      "series": null,
-      "title": "news33 (COUNTRY · 2026-10-05)",
-      "totalReadPages": 7,
-      "totalReadTime": 172
     }
   ],
   "current": {
     "authors": "cev",
     "estFinishedAt": "2026-12-27",
     "highlights": 0,
-    "id": "157",
-    "lastOpen": "2026-12-25T17:12+08:00",
+    "id": "158",
+    "lastOpen": "2026-12-25T17:31+08:00",
     "notes": 0,
     "originalTitle": null,
-    "pages": 362,
-    "progressPct": 99.4475138121547,
+    "pages": 285,
+    "progressPct": 11.228070175438596,
     "series": null,
-    "title": "Cev2-122526",
-    "totalReadPages": 144,
-    "totalReadTime": 3342
+    "title": "Cev4cwc-122526",
+    "totalReadPages": 20,
+    "totalReadTime": 687
   },
   "daily": [
     {
@@ -1894,11 +1894,11 @@
     },
     {
       "d": "2026-12-25",
-      "p": 233,
-      "s": 4673
+      "p": 253,
+      "s": 5360
     }
   ],
-  "dataVersion": "5342c6b443a7",
+  "dataVersion": "e820a53f4292",
   "hourly": [
     {
       "h": 0,
@@ -1970,7 +1970,7 @@
     },
     {
       "h": 17,
-      "s": 22739
+      "s": 23426
     },
     {
       "h": 18,
@@ -2016,15 +2016,15 @@
     },
     {
       "m": "2026-12",
-      "p": 2418,
-      "s": 71520
+      "p": 2438,
+      "s": 72207
     }
   ],
   "schemaVersion": 1,
   "totals": {
     "booksFinished": 2,
     "booksStarted": 100,
-    "pagesTurned": 7807,
-    "readSeconds": 221763
+    "pagesTurned": 7820,
+    "readSeconds": 222278
   }
 }
