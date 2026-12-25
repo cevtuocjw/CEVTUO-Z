@@ -2,22 +2,52 @@
   "books": [
     {
       "authors": "cev",
-      "estFinishedAt": "2026-12-26",
+      "estFinishedAt": "2026-12-27",
       "highlights": 0,
-      "id": "155",
-      "lastOpen": "2026-12-25T14:22+08:00",
+      "id": "157",
+      "lastOpen": "2026-12-25T17:12+08:00",
       "notes": 0,
       "originalTitle": null,
-      "pages": 142,
-      "progressPct": 62.676056338028175,
+      "pages": 362,
+      "progressPct": 99.4475138121547,
       "series": null,
-      "title": "Cev1-122326",
-      "totalReadPages": 51,
-      "totalReadTime": 1189
+      "title": "Cev2-122526",
+      "totalReadPages": 144,
+      "totalReadTime": 3342
     },
     {
       "authors": "cev",
-      "estFinishedAt": "2026-12-27",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "156",
+      "lastOpen": "2026-12-25T14:41+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 153,
+      "progressPct": 94.11764705882352,
+      "series": null,
+      "title": "Cev1-122526",
+      "totalReadPages": 54,
+      "totalReadTime": 811
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "155",
+      "lastOpen": "2026-12-25T14:25+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 142,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-122326",
+      "totalReadPages": 58,
+      "totalReadTime": 1363
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
       "highlights": 0,
       "id": "154",
       "lastOpen": "2026-12-24T13:54+08:00",
@@ -77,7 +107,7 @@
     },
     {
       "authors": "cev",
-      "estFinishedAt": "2026-12-28",
+      "estFinishedAt": "2026-12-27",
       "highlights": 0,
       "id": "148",
       "lastOpen": "2026-12-21T11:48+08:00",
@@ -92,7 +122,7 @@
     },
     {
       "authors": "cev",
-      "estFinishedAt": "2026-12-27",
+      "estFinishedAt": "2026-12-26",
       "highlights": 0,
       "id": "150",
       "lastOpen": "2026-12-19T16:00+08:00",
@@ -137,7 +167,7 @@
     },
     {
       "authors": "cev",
-      "estFinishedAt": "2026-12-27",
+      "estFinishedAt": "2026-12-26",
       "highlights": 0,
       "id": "147",
       "lastOpen": "2026-12-16T17:22+08:00",
@@ -197,7 +227,7 @@
     },
     {
       "authors": "cev",
-      "estFinishedAt": "2026-12-28",
+      "estFinishedAt": "2026-12-27",
       "highlights": 0,
       "id": "142",
       "lastOpen": "2026-12-15T14:13+08:00",
@@ -452,7 +482,7 @@
     },
     {
       "authors": "Elizabeth David",
-      "estFinishedAt": "2027-01-02",
+      "estFinishedAt": "2027-01-01",
       "highlights": 0,
       "id": "125",
       "lastOpen": "2026-11-23T10:12+08:00",
@@ -902,7 +932,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2026-12-28",
+      "estFinishedAt": "2026-12-27",
       "highlights": 0,
       "id": "96",
       "lastOpen": "2026-11-01T15:32+08:00",
@@ -947,7 +977,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2026-12-27",
+      "estFinishedAt": "2026-12-26",
       "highlights": 0,
       "id": "93",
       "lastOpen": "2026-10-31T10:53+08:00",
@@ -962,7 +992,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2027-01-01",
+      "estFinishedAt": "2026-12-31",
       "highlights": 0,
       "id": "91",
       "lastOpen": "2026-10-30T23:44+08:00",
@@ -1277,7 +1307,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2026-12-27",
+      "estFinishedAt": "2026-12-26",
       "highlights": 0,
       "id": "70",
       "lastOpen": "2026-10-13T13:53+08:00",
@@ -1322,7 +1352,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2027-01-01",
+      "estFinishedAt": "2026-12-31",
       "highlights": 0,
       "id": "67",
       "lastOpen": "2026-10-12T10:42+08:00",
@@ -1352,7 +1382,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2026-12-27",
+      "estFinishedAt": "2026-12-26",
       "highlights": 0,
       "id": "65",
       "lastOpen": "2026-10-12T10:15+08:00",
@@ -1469,52 +1499,22 @@
       "title": "news33 (COUNTRY · 2026-10-05)",
       "totalReadPages": 7,
       "totalReadTime": 172
-    },
-    {
-      "authors": "cev",
-      "estFinishedAt": "2026-12-26",
-      "highlights": 0,
-      "id": "57",
-      "lastOpen": "2026-10-09T13:59+08:00",
-      "notes": 0,
-      "originalTitle": null,
-      "pages": 104,
-      "progressPct": 100,
-      "series": null,
-      "title": "News1-10-8-2026",
-      "totalReadPages": 89,
-      "totalReadTime": 3483
-    },
-    {
-      "authors": "cjw",
-      "estFinishedAt": "2026-12-28",
-      "highlights": 1,
-      "id": "56",
-      "lastOpen": "2026-10-08T11:03+08:00",
-      "notes": 0,
-      "originalTitle": "ART＆FASHION · 2026-10-02",
-      "pages": 453,
-      "progressPct": 50.331125827814574,
-      "series": null,
-      "title": "news32 (ART＆FASHION · 2026-10-02)",
-      "totalReadPages": 132,
-      "totalReadTime": 4731
     }
   ],
   "current": {
     "authors": "cev",
-    "estFinishedAt": "2026-12-26",
+    "estFinishedAt": "2026-12-27",
     "highlights": 0,
-    "id": "155",
-    "lastOpen": "2026-12-25T14:22+08:00",
+    "id": "157",
+    "lastOpen": "2026-12-25T17:12+08:00",
     "notes": 0,
     "originalTitle": null,
-    "pages": 142,
-    "progressPct": 62.676056338028175,
+    "pages": 362,
+    "progressPct": 99.4475138121547,
     "series": null,
-    "title": "Cev1-122326",
-    "totalReadPages": 51,
-    "totalReadTime": 1189
+    "title": "Cev2-122526",
+    "totalReadPages": 144,
+    "totalReadTime": 3342
   },
   "daily": [
     {
@@ -1894,11 +1894,11 @@
     },
     {
       "d": "2026-12-25",
-      "p": 21,
-      "s": 346
+      "p": 233,
+      "s": 4673
     }
   ],
-  "dataVersion": "7630da4072ec",
+  "dataVersion": "5342c6b443a7",
   "hourly": [
     {
       "h": 0,
@@ -1958,19 +1958,19 @@
     },
     {
       "h": 14,
-      "s": 23899
+      "s": 25889
     },
     {
       "h": 15,
-      "s": 23098
+      "s": 23786
     },
     {
       "h": 16,
-      "s": 32275
+      "s": 33711
     },
     {
       "h": 17,
-      "s": 22526
+      "s": 22739
     },
     {
       "h": 18,
@@ -2016,15 +2016,15 @@
     },
     {
       "m": "2026-12",
-      "p": 2206,
-      "s": 67193
+      "p": 2418,
+      "s": 71520
     }
   ],
   "schemaVersion": 1,
   "totals": {
     "booksFinished": 2,
     "booksStarted": 100,
-    "pagesTurned": 7823,
-    "readSeconds": 225650
+    "pagesTurned": 7807,
+    "readSeconds": 221763
   }
 }
