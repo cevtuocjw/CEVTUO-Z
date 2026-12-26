@@ -2,8 +2,8 @@
   "collection": "COOF2026",
   "collections": [
     {
-      "count": 180,
-      "latestAt": "2026-12-19",
+      "count": 182,
+      "latestAt": "2026-12-27",
       "name": "COOF2026",
       "path": "data/coof/COOF2026/index.json"
     },
@@ -46,16 +46,16 @@
   ],
   "counts": {
     "rated": 0,
-    "total": 180
+    "total": 182
   },
-  "dataVersion": "ed0c5884d6eb",
+  "dataVersion": "4d4ecd43e908",
   "genres": [
     {
-      "count": 128,
+      "count": 130,
       "name": "剧情"
     },
     {
-      "count": 34,
+      "count": 35,
       "name": "喜剧"
     },
     {
@@ -88,6 +88,10 @@
     },
     {
       "count": 9,
+      "name": "历史"
+    },
+    {
+      "count": 9,
       "name": "奇幻"
     },
     {
@@ -99,10 +103,6 @@
       "name": "冒险"
     },
     {
-      "count": 8,
-      "name": "历史"
-    },
-    {
       "count": 7,
       "name": "音乐"
     },
@@ -111,16 +111,16 @@
       "name": "同性"
     },
     {
+      "count": 6,
+      "name": "战争"
+    },
+    {
       "count": 5,
       "name": "动画"
     },
     {
       "count": 5,
       "name": "恐怖"
-    },
-    {
-      "count": 5,
-      "name": "战争"
     },
     {
       "count": 4,
@@ -155,26 +155,74 @@
     "cast": [],
     "collection": "COOF2026",
     "country": [
-      "加拿大",
-      "匈牙利"
+      "美国"
     ],
     "director": [],
     "genres": [
-      "剧情"
+      "剧情",
+      "历史",
+      "战争"
     ],
-    "id": "43b09462-a4af-81bb-97b4-fef2d09e6925",
+    "id": "44209462-a4af-8141-9c39-ed8716c9ecb3",
     "mediaType": "影",
     "note": null,
-    "order": 181,
-    "poster": "data/coof/posters/43b09462-a4af-81bb-97b4-fef2d09e6925.jpg",
+    "order": 183,
+    "poster": "data/coof/posters/44209462-a4af-8141-9c39-ed8716c9ecb3.jpg",
     "rating": null,
-    "runtimeMin": 91,
+    "runtimeMin": 127,
     "status": "watched",
-    "title": "蓝鹭 Blue Heron",
-    "watchedAt": "2026-12-19",
-    "year": 2025
+    "title": "蚊子杯：最后一役 The Mosquito Bowl",
+    "watchedAt": "2026-12-27",
+    "year": 2026
   },
   "recent": [
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "历史",
+        "战争"
+      ],
+      "id": "44209462-a4af-8141-9c39-ed8716c9ecb3",
+      "mediaType": "影",
+      "note": null,
+      "order": 183,
+      "poster": "data/coof/posters/44209462-a4af-8141-9c39-ed8716c9ecb3.jpg",
+      "rating": null,
+      "runtimeMin": 127,
+      "status": "watched",
+      "title": "蚊子杯：最后一役 The Mosquito Bowl",
+      "watchedAt": "2026-12-27",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "id": "44209462-a4af-81a2-bb7a-e1a0896b553e",
+      "mediaType": "影",
+      "note": null,
+      "order": 182,
+      "poster": "data/coof/posters/44209462-a4af-81a2-bb7a-e1a0896b553e.jpg",
+      "rating": null,
+      "runtimeMin": 120,
+      "status": "watched",
+      "title": "穿普拉达的女王2 The Devil Wears Prada 2",
+      "watchedAt": "2026-12-26",
+      "year": 2026
+    },
     {
       "cast": [],
       "collection": "COOF2026",
@@ -604,53 +652,6 @@
       "title": "失窃王国 Stolen Kingdom",
       "watchedAt": "2026-10-04",
       "year": 2025
-    },
-    {
-      "cast": [],
-      "collection": "COOF2026",
-      "country": [
-        "美国"
-      ],
-      "director": [],
-      "genres": [
-        "科幻",
-        "悬疑",
-        "惊悚"
-      ],
-      "id": "3ee09462-a4af-81e4-89bf-ee75200fbf6a",
-      "mediaType": "影",
-      "note": null,
-      "order": 163,
-      "poster": "data/coof/posters/3ee09462-a4af-81e4-89bf-ee75200fbf6a.jpg",
-      "rating": null,
-      "runtimeMin": 115,
-      "status": "watched",
-      "title": "月影杀痕 In the Shadow of the Moon",
-      "watchedAt": "2026-10-03",
-      "year": 2019
-    },
-    {
-      "cast": [],
-      "collection": "COOF2026",
-      "country": [
-        "墨西哥"
-      ],
-      "director": [],
-      "genres": [
-        "动作",
-        "犯罪"
-      ],
-      "id": "3ed09462-a4af-814e-81a9-cbe592d361aa",
-      "mediaType": "影",
-      "note": "netflix",
-      "order": 162,
-      "poster": "data/coof/posters/3ed09462-a4af-814e-81a9-cbe592d361aa.jpg",
-      "rating": null,
-      "runtimeMin": 91,
-      "status": "watched",
-      "title": "夜巡毒枭 La Captura",
-      "watchedAt": "2026-10-03",
-      "year": 2026
     }
   ],
   "schemaVersion": 1

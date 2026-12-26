@@ -1,8 +1,55 @@
 {
   "collection": "COOF2026",
-  "dataVersion": "918efe9cd821",
+  "dataVersion": "db43340229f4",
   "schemaVersion": 1,
   "titles": [
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "历史",
+        "战争"
+      ],
+      "id": "44209462-a4af-8141-9c39-ed8716c9ecb3",
+      "mediaType": "影",
+      "note": null,
+      "order": 183,
+      "poster": "data/coof/posters/44209462-a4af-8141-9c39-ed8716c9ecb3.jpg",
+      "rating": null,
+      "runtimeMin": 127,
+      "status": "watched",
+      "title": "蚊子杯：最后一役 The Mosquito Bowl",
+      "watchedAt": "2026-12-27",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "id": "44209462-a4af-81a2-bb7a-e1a0896b553e",
+      "mediaType": "影",
+      "note": null,
+      "order": 182,
+      "poster": "data/coof/posters/44209462-a4af-81a2-bb7a-e1a0896b553e.jpg",
+      "rating": null,
+      "runtimeMin": 120,
+      "status": "watched",
+      "title": "穿普拉达的女王2 The Devil Wears Prada 2",
+      "watchedAt": "2026-12-26",
+      "year": 2026
+    },
     {
       "cast": [],
       "collection": "COOF2026",
