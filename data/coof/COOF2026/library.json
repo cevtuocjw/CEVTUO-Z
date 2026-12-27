@@ -1,8 +1,81 @@
 {
   "collection": "COOF2026",
-  "dataVersion": "6a38ed9dfb1a",
+  "dataVersion": "8896a49e1b6b",
   "schemaVersion": 1,
   "titles": [
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "英国",
+        "爱尔兰",
+        "塞浦路斯"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "id": "44309462-a4af-8138-95cc-d918034bde3c",
+      "mediaType": "影",
+      "note": null,
+      "order": 188,
+      "poster": "data/coof/posters/44309462-a4af-8138-95cc-d918034bde3c.jpg",
+      "rating": null,
+      "runtimeMin": 102,
+      "status": "watched",
+      "title": "500英里 500 Miles",
+      "watchedAt": "2026-12-27",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "英国",
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情"
+      ],
+      "id": "44309462-a4af-815f-817c-ff81ad0c66b1",
+      "mediaType": "影",
+      "note": null,
+      "order": 187,
+      "poster": "data/coof/posters/44309462-a4af-815f-817c-ff81ad0c66b1.jpg",
+      "rating": null,
+      "runtimeMin": 114,
+      "status": "watched",
+      "title": "再见琼 Goodbye June",
+      "watchedAt": "2026-12-27",
+      "year": 2025
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国",
+        "日本"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "悬疑",
+        "惊悚"
+      ],
+      "id": "44309462-a4af-810f-913b-dfdc6dc87c9f",
+      "mediaType": "影",
+      "note": null,
+      "order": 186,
+      "poster": "data/coof/posters/44309462-a4af-810f-913b-dfdc6dc87c9f.jpg",
+      "rating": null,
+      "runtimeMin": 133,
+      "status": "watched",
+      "title": "天国与地狱 Highest 2 Lowest",
+      "watchedAt": "2026-12-27",
+      "year": 2025
+    },
     {
       "cast": [],
       "collection": "COOF2026",

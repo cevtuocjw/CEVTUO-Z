@@ -2,7 +2,7 @@
   "collection": "COOF2026",
   "collections": [
     {
-      "count": 184,
+      "count": 187,
       "latestAt": "2026-12-27",
       "name": "COOF2026",
       "path": "data/coof/COOF2026/index.json"
@@ -46,20 +46,20 @@
   ],
   "counts": {
     "rated": 0,
-    "total": 184
+    "total": 187
   },
-  "dataVersion": "59e3f85783db",
+  "dataVersion": "c316fece5f3f",
   "genres": [
     {
-      "count": 131,
+      "count": 134,
       "name": "剧情"
     },
     {
-      "count": 36,
+      "count": 37,
       "name": "喜剧"
     },
     {
-      "count": 30,
+      "count": 31,
       "name": "惊悚"
     },
     {
@@ -87,16 +87,16 @@
       "name": "科幻"
     },
     {
+      "count": 10,
+      "name": "悬疑"
+    },
+    {
       "count": 9,
       "name": "历史"
     },
     {
       "count": 9,
       "name": "奇幻"
-    },
-    {
-      "count": 9,
-      "name": "悬疑"
     },
     {
       "count": 8,
@@ -155,25 +155,101 @@
     "cast": [],
     "collection": "COOF2026",
     "country": [
-      "美国"
+      "英国",
+      "爱尔兰",
+      "塞浦路斯"
     ],
     "director": [],
     "genres": [
-      "剧情"
+      "剧情",
+      "喜剧"
     ],
-    "id": "44309462-a4af-818b-ba17-caf70626d36b",
+    "id": "44309462-a4af-8138-95cc-d918034bde3c",
     "mediaType": "影",
     "note": null,
-    "order": 185,
-    "poster": "data/coof/posters/44309462-a4af-818b-ba17-caf70626d36b.jpg",
+    "order": 188,
+    "poster": "data/coof/posters/44309462-a4af-8138-95cc-d918034bde3c.jpg",
     "rating": null,
-    "runtimeMin": 120,
+    "runtimeMin": 102,
     "status": "watched",
-    "title": "迷鼠 Mouse",
+    "title": "500英里 500 Miles",
     "watchedAt": "2026-12-27",
     "year": 2026
   },
   "recent": [
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "英国",
+        "爱尔兰",
+        "塞浦路斯"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "id": "44309462-a4af-8138-95cc-d918034bde3c",
+      "mediaType": "影",
+      "note": null,
+      "order": 188,
+      "poster": "data/coof/posters/44309462-a4af-8138-95cc-d918034bde3c.jpg",
+      "rating": null,
+      "runtimeMin": 102,
+      "status": "watched",
+      "title": "500英里 500 Miles",
+      "watchedAt": "2026-12-27",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "英国",
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情"
+      ],
+      "id": "44309462-a4af-815f-817c-ff81ad0c66b1",
+      "mediaType": "影",
+      "note": null,
+      "order": 187,
+      "poster": "data/coof/posters/44309462-a4af-815f-817c-ff81ad0c66b1.jpg",
+      "rating": null,
+      "runtimeMin": 114,
+      "status": "watched",
+      "title": "再见琼 Goodbye June",
+      "watchedAt": "2026-12-27",
+      "year": 2025
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国",
+        "日本"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "悬疑",
+        "惊悚"
+      ],
+      "id": "44309462-a4af-810f-913b-dfdc6dc87c9f",
+      "mediaType": "影",
+      "note": null,
+      "order": 186,
+      "poster": "data/coof/posters/44309462-a4af-810f-913b-dfdc6dc87c9f.jpg",
+      "rating": null,
+      "runtimeMin": 133,
+      "status": "watched",
+      "title": "天国与地狱 Highest 2 Lowest",
+      "watchedAt": "2026-12-27",
+      "year": 2025
+    },
     {
       "cast": [],
       "collection": "COOF2026",
@@ -581,78 +657,6 @@
       "title": "巴黎圣母院 The Hunchback of Notre Dame",
       "watchedAt": "2026-10-07",
       "year": 1982
-    },
-    {
-      "cast": [],
-      "collection": "COOF2026",
-      "country": [
-        "法国"
-      ],
-      "director": [],
-      "genres": [
-        "剧情",
-        "悬疑",
-        "音乐"
-      ],
-      "id": "3f109462-a4af-81f2-8740-c864717f2e1e",
-      "mediaType": "影",
-      "note": null,
-      "order": 168,
-      "poster": "data/coof/posters/3f109462-a4af-81f2-8740-c864717f2e1e.jpg",
-      "rating": null,
-      "runtimeMin": 91,
-      "status": "watched",
-      "title": "巴克斯泰尔，薇拉·巴克斯泰尔 Baxter, Vera Baxter",
-      "watchedAt": "2026-10-06",
-      "year": 1977
-    },
-    {
-      "cast": [],
-      "collection": "COOF2026",
-      "country": [
-        "英国"
-      ],
-      "director": [],
-      "genres": [
-        "剧情"
-      ],
-      "id": "3f109462-a4af-80c7-9524-eaf786f92502",
-      "mediaType": "影",
-      "note": null,
-      "order": 167,
-      "poster": "data/coof/posters/3f109462-a4af-80c7-9524-eaf786f92502.jpg",
-      "rating": null,
-      "runtimeMin": 95,
-      "status": "watched",
-      "title": "弗吉尼亚·伍尔夫的夜与日 Virginia Woolf’s Night & Day",
-      "watchedAt": "2026-10-06",
-      "year": 2026
-    },
-    {
-      "cast": [],
-      "collection": "COOF2026",
-      "country": [
-        "葡萄牙",
-        "法国",
-        "美国",
-        "波兰"
-      ],
-      "director": [],
-      "genres": [
-        "剧情",
-        "爱情"
-      ],
-      "id": "3f109462-a4af-81fe-941c-e29df5aefb7f",
-      "mediaType": "影",
-      "note": "贾木许 监制",
-      "order": 166,
-      "poster": "data/coof/posters/3f109462-a4af-81fe-941c-e29df5aefb7f.jpg",
-      "rating": null,
-      "runtimeMin": 76,
-      "status": "watched",
-      "title": "波尔图 Porto",
-      "watchedAt": "2026-10-06",
-      "year": 2016
     }
   ],
   "schemaVersion": 1
