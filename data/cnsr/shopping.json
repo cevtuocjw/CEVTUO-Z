@@ -3,16 +3,97 @@
  "label": "Shopping",
  "notionId": "3dff24c4e01f496d86b5a7fb5b3b133b",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-12-25T12:44+08:00",
+ "updatedAt": "2026-12-27T12:27+08:00",
  "counts": {
   "days": 5,
-  "lines": 34,
-  "hidden": 44,
-  "links": 4,
-  "images": 3,
+  "lines": 32,
+  "hidden": 11,
+  "links": 8,
+  "images": 2,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "44109462-a4af-81e2-a69a-f0783e6cf432",
+   "date": "2026-12-25",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "“1”瞬永恒 索尼发布黑卡®系列全画幅新旗舰RX1R III",
+     "links": [
+      {
+       "t": "“1”瞬永恒 索尼发布黑卡®系列全画幅新旗舰RX1R III",
+       "href": "https://www.sony.com.cn/content/sonyportal/zh-cn/cms/newscenter/product/2025/20250716-1.html",
+       "title": "“1”瞬永恒 索尼发布黑卡®系列全画幅新旗舰RX1R III",
+       "desc": "索尼（Sony）在中国网站，全面介绍Sony公司的各项业务.提供丰富的产品信息，包括数码相机，摄像机，笔记本电脑，电视系列，影音产品等以及售后服务和购买服务"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "设计工作室 Atelier Oï",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "法国历史悠久的珐琅工坊 Longwy",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "消弭艺术与器物、观赏与使用之间的边界",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "cassandre candle 861759RDTBR1000",
+     "links": [
+      {
+       "t": "cassandre candle 861759RDTBR1000",
+       "href": "https://www.ysl.com/en-gb/pr/cassandre-candle-861759RDTBR1000.html"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "Scotch and Soda | Designer Apparel & Accessories",
+     "links": [
+      {
+       "t": "Scotch and Soda | Designer Apparel & Accessories",
+       "href": "https://www.scotchandsoda.com/",
+       "title": "Scotch and Soda | Designer Apparel & Accessories",
+       "desc": "Discover men’s and women’s clothing from Scotch & Soda. Thoughtfully designed apparel, accessories, and denim with premium fabrics and modern style, inspired by Amsterdam."
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "PowerShot TX1 - Canon Camera Museum",
+     "links": [
+      {
+       "t": "PowerShot TX1 - Canon Camera Museum",
+       "href": "https://global.canon/en/c-museum/product/dcc541.html",
+       "title": "PowerShot TX1 - Canon Camera Museum",
+       "desc": "Here, you can find out about Canon"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "加拿大牛仔品牌 Naked & Famous 推出的 “Sumi Ink Coated Selvedge” 系列",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [
+    {
+     "src": "data/cnsr/img/44109462a4af81bcb7f7f7a814ef490e.jpg",
+     "caption": ""
+    }
+   ],
+   "imagesSeen": 1
+  },
   {
    "id": "43f09462-a4af-8114-97c1-f77c3f94e383",
    "date": "2026-12-23",
@@ -205,75 +286,6 @@
    "more": 11,
    "images": [],
    "imagesSeen": 0
-  },
-  {
-   "id": "43709462-a4af-8107-a6bd-f803fc5c33c4",
-   "date": "2026-12-15",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "他们把有机的未来主义注入了 OEM 的骨血里，形成了贯穿全品牌的设计语言：产品统一单色调，造型是圆润的有机曲线，像人体的肌理，又像来自未来的工业造物；包装上几乎没有多余的装饰，品牌标识低调不抢眼，把注意力都留给产品本身的质感。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "OEM 习惯将日常身体护理、户外运动补给与情绪疗愈结合在一起，形成一种克制、温和且细腻的独特气质。而在这份独特气质的背后，还离不开洛杉矶设计工作室 Body Shop，一家曾为谷歌、微软、Yeezy 等品牌操刀的探索性设计工作室（Shun Kinoshita 曾经是 Yeezy 团队的一员，两者长期合作并非偶然）。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "OEM 是 On Earth Momentarily 的缩写，中文可以理解为 “暂居地球”（表达人在地球上停留的时间非常短暂）。2021 年，来自苏格兰的 Ceilidh MacLeod 与日本出身的设计师 Shun Kinoshita 联合创立了这个品牌，主打 “New Drugstore（新概念药房）”，是一个围绕“极简美学 + 功能型护理”的自我护理生活方式品牌。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "我总会想起一个品牌——District Vision，二者都是信奉极简与克制的设计审美，不过核心理念各不相同。District Vision 做跑步装备，提出「正念运动」的概念，希望让跑步成为向内的修行。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "ZYN是一种放在上唇和牙龈之间使用的微型尼古丁袋，形似小茶包，不含烟草叶，通过尼古丁盐提供满足感。它被定位为传统香烟的替代品，是菲莫国际“无烟未来”战略的核心产品之一，也是目前全球销量第一的尼古丁袋品牌。在美国，ZYN的部分产品已获得FDA授权销售，被认定“适合保护公众健康”。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Vire Health是一家有深厚学术背景（十年热生理学研究）和行业背书（Oura创始团队）的公司。它通过 “腰部佩戴” 这一独特的产品形态，将 “核心体温” 这一常被忽略的信号作为切入点，主打昼夜节律健康，并精准地将其初期战略聚焦在女性健康这一需求明确的市场上。它的产品能否成功，将取决于用户是否真的愿意为了更准确的体温数据，而接受一种新的、非传统的佩戴方式。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "💎 总结",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "同时，Vire Clip也进入了专业研究场景以验证其价值：它正被用于赫尔辛基新儿童医院的一项睡眠研究，并参与了一项由非营利组织主导的、关于更年期潮热检测的研究项目。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "为此，公司推出了 “Vire 100” 计划：在更广泛的市场推广前，先向100名女性用户以449欧元的价格出售首批设备。这些早期用户将组成一个测试社群，每周与女性健康专家交流，并直接参与产品功能和数据洞察方式的塑造。公司计划在2027年进行更大范围的推广。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Vire Health的市场切入策略非常清晰，聚焦于女性健康，特别是生命阶段的体温变化。它旨在帮助女性理解体温在月经周期以及围绝经期（Perimenopause） 等阶段的变化模式。",
-     "links": []
-    }
-   ],
-   "more": 33,
-   "images": [
-    {
-     "src": "data/cnsr/img/43709462a4af818fb78df03b7b8810c0.jpg",
-     "caption": ""
-    },
-    {
-     "src": "data/cnsr/img/43709462a4af81d6a727f3d0d7dc6c5b.jpg",
-     "caption": ""
-    }
-   ],
-   "imagesSeen": 2
   }
  ]
 }

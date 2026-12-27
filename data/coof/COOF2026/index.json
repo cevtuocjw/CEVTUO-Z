@@ -2,7 +2,7 @@
   "collection": "COOF2026",
   "collections": [
     {
-      "count": 182,
+      "count": 184,
       "latestAt": "2026-12-27",
       "name": "COOF2026",
       "path": "data/coof/COOF2026/index.json"
@@ -46,24 +46,24 @@
   ],
   "counts": {
     "rated": 0,
-    "total": 182
+    "total": 184
   },
-  "dataVersion": "4d4ecd43e908",
+  "dataVersion": "59e3f85783db",
   "genres": [
     {
-      "count": 130,
+      "count": 131,
       "name": "剧情"
     },
     {
-      "count": 35,
+      "count": 36,
       "name": "喜剧"
     },
     {
-      "count": 29,
+      "count": 30,
       "name": "惊悚"
     },
     {
-      "count": 23,
+      "count": 24,
       "name": "犯罪"
     },
     {
@@ -159,23 +159,68 @@
     ],
     "director": [],
     "genres": [
-      "剧情",
-      "历史",
-      "战争"
+      "剧情"
     ],
-    "id": "44209462-a4af-8141-9c39-ed8716c9ecb3",
+    "id": "44309462-a4af-818b-ba17-caf70626d36b",
     "mediaType": "影",
     "note": null,
-    "order": 183,
-    "poster": "data/coof/posters/44209462-a4af-8141-9c39-ed8716c9ecb3.jpg",
+    "order": 185,
+    "poster": "data/coof/posters/44309462-a4af-818b-ba17-caf70626d36b.jpg",
     "rating": null,
-    "runtimeMin": 127,
+    "runtimeMin": 120,
     "status": "watched",
-    "title": "蚊子杯：最后一役 The Mosquito Bowl",
+    "title": "迷鼠 Mouse",
     "watchedAt": "2026-12-27",
     "year": 2026
   },
   "recent": [
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情"
+      ],
+      "id": "44309462-a4af-818b-ba17-caf70626d36b",
+      "mediaType": "影",
+      "note": null,
+      "order": 185,
+      "poster": "data/coof/posters/44309462-a4af-818b-ba17-caf70626d36b.jpg",
+      "rating": null,
+      "runtimeMin": 120,
+      "status": "watched",
+      "title": "迷鼠 Mouse",
+      "watchedAt": "2026-12-27",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国",
+        "法国"
+      ],
+      "director": [],
+      "genres": [
+        "喜剧",
+        "惊悚",
+        "犯罪"
+      ],
+      "id": "44309462-a4af-812a-acd6-c0aea04585ff",
+      "mediaType": "影",
+      "note": null,
+      "order": 184,
+      "poster": "data/coof/posters/44309462-a4af-812a-acd6-c0aea04585ff.jpg",
+      "rating": null,
+      "runtimeMin": 89,
+      "status": "watched",
+      "title": "画廊主 The Gallerist",
+      "watchedAt": "2026-12-27",
+      "year": 2026
+    },
     {
       "cast": [],
       "collection": "COOF2026",
@@ -608,50 +653,6 @@
       "title": "波尔图 Porto",
       "watchedAt": "2026-10-06",
       "year": 2016
-    },
-    {
-      "cast": [],
-      "collection": "COOF2026",
-      "country": [
-        "法国"
-      ],
-      "director": [],
-      "genres": [
-        "剧情"
-      ],
-      "id": "3ef09462-a4af-80c6-b9bf-fe82a7feee5f",
-      "mediaType": "影",
-      "note": "Ganna",
-      "order": 165,
-      "poster": "data/coof/posters/3ef09462-a4af-80c6-b9bf-fe82a7feee5f.jpg",
-      "rating": null,
-      "runtimeMin": 102,
-      "status": "watched",
-      "title": "阿道夫 Adolphe",
-      "watchedAt": "2026-10-04",
-      "year": 2002
-    },
-    {
-      "cast": [],
-      "collection": "COOF2026",
-      "country": [
-        "美国"
-      ],
-      "director": [],
-      "genres": [
-        "纪录片"
-      ],
-      "id": "3ef09462-a4af-81b0-8277-d9d4541c3cc9",
-      "mediaType": "影",
-      "note": null,
-      "order": 164,
-      "poster": "data/coof/posters/3ef09462-a4af-81b0-8277-d9d4541c3cc9.jpg",
-      "rating": null,
-      "runtimeMin": 74,
-      "status": "watched",
-      "title": "失窃王国 Stolen Kingdom",
-      "watchedAt": "2026-10-04",
-      "year": 2025
     }
   ],
   "schemaVersion": 1

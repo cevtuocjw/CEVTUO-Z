@@ -1,26 +1,26 @@
 {
   "brands": {
     "coof": {
-      "changedAt": "2026-12-27T03:16+08:00",
-      "dataVersion": "03c1c70c6044",
+      "changedAt": "2026-12-27T12:27+08:00",
+      "dataVersion": "da4a76dbcdcd",
       "parts": {
-        "COOF2026": "4d4ecd43e908"
+        "COOF2026": "59e3f85783db"
       }
     }
   },
   "cadence": "PT5H",
-  "generatedAt": "2026-12-27T03:16+08:00",
-  "nextScheduledAt": "2026-12-27T04:00+08:00",
-  "runId": "51995667050",
+  "generatedAt": "2026-12-27T12:27+08:00",
+  "nextScheduledAt": "2026-12-27T13:00+08:00",
+  "runId": "52056650325",
   "schemaVersion": 1,
   "sources": [
     {
       "changed": true,
       "id": "notion-coof",
-      "itemsIn": 182,
-      "lastAttemptAt": "2026-12-27T03:16+08:00",
-      "lastSuccessAt": "2026-12-27T03:16+08:00",
-      "latencyMs": 5114,
+      "itemsIn": 184,
+      "lastAttemptAt": "2026-12-27T12:27+08:00",
+      "lastSuccessAt": "2026-12-27T12:27+08:00",
+      "latencyMs": 5559,
       "staleAfterHours": 15,
       "status": "ok"
     }
