@@ -4,17 +4,17 @@
       "authors": "cev",
       "estFinishedAt": "2026-12-29",
       "folder": "news1",
-      "highlights": 12,
+      "highlights": 14,
       "id": "ta:Cev4cwc-122526\u0000cev",
-      "lastOpen": "2026-12-28T17:48+08:00",
+      "lastOpen": "2026-12-28T18:11+08:00",
       "notes": 0,
       "originalTitle": null,
       "pages": 162,
-      "progressPct": 53.70370370370371,
+      "progressPct": 56.17283950617284,
       "series": null,
       "title": "Cev4cwc-122526",
-      "totalReadPages": 60,
-      "totalReadTime": 2322
+      "totalReadPages": 64,
+      "totalReadTime": 2516
     },
     {
       "authors": "cev",
@@ -1605,17 +1605,17 @@
     "authors": "cev",
     "estFinishedAt": "2026-12-29",
     "folder": "news1",
-    "highlights": 12,
+    "highlights": 14,
     "id": "ta:Cev4cwc-122526\u0000cev",
-    "lastOpen": "2026-12-28T17:48+08:00",
+    "lastOpen": "2026-12-28T18:11+08:00",
     "notes": 0,
     "originalTitle": null,
     "pages": 162,
-    "progressPct": 53.70370370370371,
+    "progressPct": 56.17283950617284,
     "series": null,
     "title": "Cev4cwc-122526",
-    "totalReadPages": 60,
-    "totalReadTime": 2322
+    "totalReadPages": 64,
+    "totalReadTime": 2516
   },
   "daily": [
     {
@@ -2000,11 +2000,11 @@
     },
     {
       "d": "2026-12-28",
-      "p": 127,
-      "s": 4170
+      "p": 132,
+      "s": 4364
     }
   ],
-  "dataVersion": "40ce014d5fc6",
+  "dataVersion": "75f82b82684b",
   "hourly": [
     {
       "h": 0,
@@ -2076,11 +2076,11 @@
     },
     {
       "h": 17,
-      "s": 24185
+      "s": 24259
     },
     {
       "h": 18,
-      "s": 21370
+      "s": 21490
     },
     {
       "h": 19,
@@ -2122,15 +2122,15 @@
     },
     {
       "m": "2026-12",
-      "p": 2565,
-      "s": 76377
+      "p": 2570,
+      "s": 76571
     }
   ],
   "schemaVersion": 1,
   "totals": {
     "booksFinished": 2,
     "booksStarted": 100,
-    "pagesTurned": 7830,
-    "readSeconds": 223860
+    "pagesTurned": 7834,
+    "readSeconds": 224054
   }
 }
