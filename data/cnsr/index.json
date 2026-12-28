@@ -1,0 +1,65 @@
+{
+ "generatedAt": "2026-12-28T12:52+08:00",
+ "sources": [
+  {
+   "key": "shopping",
+   "label": "Shopping",
+   "path": "data/cnsr/shopping.json",
+   "window": "最近 5 个 @日期",
+   "updatedAt": "2026-12-27T12:27+08:00",
+   "counts": {
+    "days": 5,
+    "lines": 32,
+    "hidden": 11,
+    "links": 8,
+    "images": 2,
+    "skippedSubtrees": 0
+   }
+  },
+  {
+   "key": "learn",
+   "label": "Learn",
+   "path": "data/cnsr/learn.json",
+   "window": "最近 5 个 @日期",
+   "updatedAt": "2026-12-28T03:26+08:00",
+   "counts": {
+    "days": 5,
+    "lines": 29,
+    "hidden": 33,
+    "links": 0,
+    "images": 0,
+    "skippedSubtrees": 0
+   }
+  },
+  {
+   "key": "techlearn",
+   "label": "tech-learn",
+   "path": "data/cnsr/techlearn.json",
+   "window": "最近 5 个 @日期",
+   "updatedAt": "2026-12-28T12:52+08:00",
+   "counts": {
+    "days": 5,
+    "lines": 14,
+    "hidden": 52,
+    "links": 0,
+    "images": 0,
+    "skippedSubtrees": 0
+   }
+  },
+  {
+   "key": "techai",
+   "label": "TECH-AI",
+   "path": "data/cnsr/techai.json",
+   "window": "最近 5 个 @日期",
+   "updatedAt": "2026-12-27T03:16+08:00",
+   "counts": {
+    "days": 5,
+    "lines": 24,
+    "hidden": 42,
+    "links": 1,
+    "images": 0,
+    "skippedSubtrees": 0
+   }
+  }
+ ]
+}

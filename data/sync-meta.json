@@ -1,0 +1,29 @@
+{
+  "brands": {
+    "coof": {
+      "changedAt": "2026-12-27T19:36+08:00",
+      "dataVersion": "656203a3d4f7",
+      "parts": {
+        "COOF2026": "c316fece5f3f"
+      }
+    }
+  },
+  "cadence": "PT5H",
+  "generatedAt": "2026-12-27T19:36+08:00",
+  "nextScheduledAt": "2026-12-27T23:00+08:00",
+  "runId": "52102560061",
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "changed": true,
+      "id": "notion-coof",
+      "itemsIn": 187,
+      "lastAttemptAt": "2026-12-27T19:36+08:00",
+      "lastSuccessAt": "2026-12-27T19:36+08:00",
+      "latencyMs": 1484,
+      "staleAfterHours": 15,
+      "status": "ok"
+    }
+  ],
+  "trigger": "schedule"
+}

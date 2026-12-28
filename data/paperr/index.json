@@ -1,0 +1,2030 @@
+{
+  "books": [
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "158",
+      "lastOpen": "2026-12-25T17:31+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 285,
+      "progressPct": 11.228070175438596,
+      "series": null,
+      "title": "Cev4cwc-122526",
+      "totalReadPages": 20,
+      "totalReadTime": 687
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "157",
+      "lastOpen": "2026-12-25T17:12+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 362,
+      "progressPct": 99.4475138121547,
+      "series": null,
+      "title": "Cev2-122526",
+      "totalReadPages": 144,
+      "totalReadTime": 3342
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "156",
+      "lastOpen": "2026-12-25T14:41+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 153,
+      "progressPct": 94.11764705882352,
+      "series": null,
+      "title": "Cev1-122526",
+      "totalReadPages": 54,
+      "totalReadTime": 811
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "155",
+      "lastOpen": "2026-12-25T14:25+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 142,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-122326",
+      "totalReadPages": 58,
+      "totalReadTime": 1363
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "154",
+      "lastOpen": "2026-12-24T13:54+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 217,
+      "progressPct": 98.61751152073732,
+      "series": null,
+      "title": "Cev2-🎄122426",
+      "totalReadPages": 95,
+      "totalReadTime": 1423
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "153",
+      "lastOpen": "2026-12-24T12:41+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 155,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-🎄122426",
+      "totalReadPages": 80,
+      "totalReadTime": 1289
+    },
+    {
+      "authors": "N/A",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "152",
+      "lastOpen": "2026-12-24T12:18+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 1,
+      "progressPct": null,
+      "series": null,
+      "title": "tangrid-20261221-171624",
+      "totalReadPages": 0,
+      "totalReadTime": 0
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "151",
+      "lastOpen": "2026-12-24T12:18+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 327,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cevcwc-121726",
+      "totalReadPages": 223,
+      "totalReadTime": 10217
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "148",
+      "lastOpen": "2026-12-21T11:48+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 460,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev3-ny121626",
+      "totalReadPages": 216,
+      "totalReadTime": 7008
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "150",
+      "lastOpen": "2026-12-19T16:00+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 231,
+      "progressPct": 85.71428571428571,
+      "series": null,
+      "title": "Cev2-121726for",
+      "totalReadPages": 102,
+      "totalReadTime": 2410
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "149",
+      "lastOpen": "2026-12-18T09:18+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 172,
+      "progressPct": 97.09302325581395,
+      "series": null,
+      "title": "Cev1-121726",
+      "totalReadPages": 62,
+      "totalReadTime": 1483
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "144",
+      "lastOpen": "2026-12-17T15:26+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 114,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-121526",
+      "totalReadPages": 64,
+      "totalReadTime": 1448
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "147",
+      "lastOpen": "2026-12-16T17:22+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 243,
+      "progressPct": 98.35390946502058,
+      "series": null,
+      "title": "Cev2for-121626",
+      "totalReadPages": 113,
+      "totalReadTime": 4162
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "146",
+      "lastOpen": "2026-12-16T10:33+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 142,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-121626",
+      "totalReadPages": 70,
+      "totalReadTime": 1696
+    },
+    {
+      "authors": "威廉·B．欧文（William B. Irvine）, 胡晓阳, 芮欣, ePUBw.COM",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "145",
+      "lastOpen": "2026-12-16T09:42+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 181,
+      "progressPct": 6.629834254143646,
+      "series": null,
+      "title": "像哲学家一样生活：斯多葛哲学的生活艺术",
+      "totalReadPages": 7,
+      "totalReadTime": 485
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "143",
+      "lastOpen": "2026-12-15T17:31+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 232,
+      "progressPct": 99.13793103448276,
+      "series": null,
+      "title": "Cevcwc-121526",
+      "totalReadPages": 151,
+      "totalReadTime": 5977
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "142",
+      "lastOpen": "2026-12-15T14:13+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 274,
+      "progressPct": 12.408759124087592,
+      "series": null,
+      "title": "waist circufermence",
+      "totalReadPages": 24,
+      "totalReadTime": 732
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "141",
+      "lastOpen": "2026-12-14T17:06+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 144,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev2for-121426",
+      "totalReadPages": 85,
+      "totalReadTime": 3093
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "140",
+      "lastOpen": "2026-12-14T14:23+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 139,
+      "progressPct": 0.7194244604316548,
+      "series": null,
+      "title": "ceV1-12226",
+      "totalReadPages": 70,
+      "totalReadTime": 1710
+    },
+    {
+      "authors": "Nancy Ren",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "139",
+      "lastOpen": "2026-12-14T11:02+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 26,
+      "progressPct": 96.15384615384616,
+      "series": null,
+      "title": "（2026年第45期 总191期）贸易相关措施与法律服务周报",
+      "totalReadPages": 11,
+      "totalReadTime": 593
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "138",
+      "lastOpen": "2026-12-14T10:49+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 280,
+      "progressPct": 98.21428571428571,
+      "series": null,
+      "title": "Cev1-121426",
+      "totalReadPages": 41,
+      "totalReadTime": 1161
+    },
+    {
+      "authors": "Nancy Ren",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "137",
+      "lastOpen": "2026-12-14T10:23+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 28,
+      "progressPct": 100,
+      "series": null,
+      "title": "（2026年第46期 总192期）贸易相关措施与法律服务周报",
+      "totalReadPages": 18,
+      "totalReadTime": 214
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "136",
+      "lastOpen": "2026-12-14T10:18+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 156,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-121026",
+      "totalReadPages": 94,
+      "totalReadTime": 2586
+    },
+    {
+      "authors": "User",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "135",
+      "lastOpen": "2026-12-10T14:57+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 21,
+      "progressPct": 100,
+      "series": null,
+      "title": "2026年10月深圳市遭遇贸易摩擦情况月报（2026年第10期 总63期）",
+      "totalReadPages": 12,
+      "totalReadTime": 125
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "134",
+      "lastOpen": "2026-12-10T14:54+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 182,
+      "progressPct": 99.45054945054946,
+      "series": null,
+      "title": "Cev2-120226for",
+      "totalReadPages": 108,
+      "totalReadTime": 3663
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "133",
+      "lastOpen": "2026-12-02T17:10+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 288,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev3cwc-120226",
+      "totalReadPages": 104,
+      "totalReadTime": 4532
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "132",
+      "lastOpen": "2026-12-02T09:55+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 163,
+      "progressPct": 45.39877300613497,
+      "series": null,
+      "title": "Cev2-12126",
+      "totalReadPages": 44,
+      "totalReadTime": 1560
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "131",
+      "lastOpen": "2026-12-01T16:47+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 250,
+      "progressPct": 24,
+      "series": null,
+      "title": "Cevcwc-12126",
+      "totalReadPages": 42,
+      "totalReadTime": 1990
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "130",
+      "lastOpen": "2026-12-01T15:20+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 138,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev2-113026",
+      "totalReadPages": 101,
+      "totalReadTime": 4007
+    },
+    {
+      "authors": "Nancy Ren",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "129",
+      "lastOpen": "2026-12-01T10:29+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 25,
+      "progressPct": 100,
+      "series": null,
+      "title": "（2026年第44期 总190期）贸易相关措施与法律服务周报",
+      "totalReadPages": 23,
+      "totalReadTime": 780
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "128",
+      "lastOpen": "2026-12-01T10:11+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 150,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-112426",
+      "totalReadPages": 92,
+      "totalReadTime": 2778
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "127",
+      "lastOpen": "2026-11-25T11:43+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 185,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev2-112326for",
+      "totalReadPages": 127,
+      "totalReadTime": 4116
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "126",
+      "lastOpen": "2026-11-24T14:23+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 137,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-112326",
+      "totalReadPages": 106,
+      "totalReadTime": 5104
+    },
+    {
+      "authors": "Elizabeth David",
+      "estFinishedAt": "2027-01-01",
+      "highlights": 0,
+      "id": "125",
+      "lastOpen": "2026-11-23T10:12+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 902,
+      "progressPct": 5.875831485587583,
+      "series": null,
+      "title": "French Provincial Cooking",
+      "totalReadPages": 37,
+      "totalReadTime": 2036
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-28",
+      "highlights": 0,
+      "id": "124",
+      "lastOpen": "2026-11-20T16:02+08:00",
+      "notes": 0,
+      "originalTitle": "COUNTRY · 2026-11-16",
+      "pages": 345,
+      "progressPct": 12.46376811594203,
+      "series": null,
+      "title": "news64 (COUNTRY · 2026-11-16)",
+      "totalReadPages": 17,
+      "totalReadTime": 705
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "123",
+      "lastOpen": "2026-11-20T15:42+08:00",
+      "notes": 0,
+      "originalTitle": "ART＆FASHION · 2026-11-16",
+      "pages": 148,
+      "progressPct": 100,
+      "series": null,
+      "title": "news63 (ART＆FASHION · 2026-11-16)",
+      "totalReadPages": 86,
+      "totalReadTime": 2164
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "122",
+      "lastOpen": "2026-11-20T14:54+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 157,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev2-for112026",
+      "totalReadPages": 77,
+      "totalReadTime": 2460
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "121",
+      "lastOpen": "2026-11-20T13:51+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 152,
+      "progressPct": 98.02631578947368,
+      "series": null,
+      "title": "Cev1-112026",
+      "totalReadPages": 123,
+      "totalReadTime": 3956
+    },
+    {
+      "authors": "习近平\n亚太经合组织",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "120",
+      "lastOpen": "2026-11-20T12:11+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 46,
+      "progressPct": 100,
+      "series": null,
+      "title": "互联互通：亚太经合组织蓝图与习近平讲话",
+      "totalReadPages": 21,
+      "totalReadTime": 345
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "119",
+      "lastOpen": "2026-11-20T11:49+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 115,
+      "progressPct": 92.17391304347827,
+      "series": null,
+      "title": "Cev1-111826",
+      "totalReadPages": 71,
+      "totalReadTime": 1952
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-29",
+      "highlights": 0,
+      "id": "118",
+      "lastOpen": "2026-11-20T10:53+08:00",
+      "notes": 0,
+      "originalTitle": "ART＆FASHION · 2026-11-11",
+      "pages": 564,
+      "progressPct": 23.04964539007092,
+      "series": null,
+      "title": "news62 (ART＆FASHION · 2026-11-11)",
+      "totalReadPages": 92,
+      "totalReadTime": 5239
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "117",
+      "lastOpen": "2026-11-17T07:40+08:00",
+      "notes": 0,
+      "originalTitle": "WORLD · 2026-11-11",
+      "pages": 298,
+      "progressPct": 100,
+      "series": null,
+      "title": "news61 (WORLD · 2026-11-11)",
+      "totalReadPages": 268,
+      "totalReadTime": 6124
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "116",
+      "lastOpen": "2026-11-16T20:52+08:00",
+      "notes": 0,
+      "originalTitle": "COUNTRY · 2026-11-11",
+      "pages": 303,
+      "progressPct": 100,
+      "series": null,
+      "title": "news60 (COUNTRY · 2026-11-11)",
+      "totalReadPages": 233,
+      "totalReadTime": 3737
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "115",
+      "lastOpen": "2026-11-11T15:03+08:00",
+      "notes": 0,
+      "originalTitle": "hack · 2026-11-11",
+      "pages": 274,
+      "progressPct": 99.27007299270073,
+      "series": null,
+      "title": "news59 (hack · 2026-11-11)",
+      "totalReadPages": 72,
+      "totalReadTime": 975
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "114",
+      "lastOpen": "2026-11-11T14:38+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 259,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-air-111126",
+      "totalReadPages": 96,
+      "totalReadTime": 2330
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "113",
+      "lastOpen": "2026-11-11T13:56+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 190,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-11926",
+      "totalReadPages": 122,
+      "totalReadTime": 4155
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "112",
+      "lastOpen": "2026-11-11T11:31+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 91,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev2for 11626",
+      "totalReadPages": 58,
+      "totalReadTime": 2667
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "111",
+      "lastOpen": "2026-11-09T11:17+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 151,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-11626",
+      "totalReadPages": 99,
+      "totalReadTime": 4334
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "110",
+      "lastOpen": "2026-11-06T11:51+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 142,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev2for011426",
+      "totalReadPages": 60,
+      "totalReadTime": 1732
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "109",
+      "lastOpen": "2026-11-06T09:51+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 110,
+      "progressPct": 98.18181818181819,
+      "series": null,
+      "title": "Cev1-11426",
+      "totalReadPages": 69,
+      "totalReadTime": 1491
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "108",
+      "lastOpen": "2026-11-04T16:11+08:00",
+      "notes": 0,
+      "originalTitle": "ART＆FASHION · 2026-11-02",
+      "pages": 211,
+      "progressPct": 100,
+      "series": null,
+      "title": "news58 (ART＆FASHION · 2026-11-02)",
+      "totalReadPages": 101,
+      "totalReadTime": 2856
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "107",
+      "lastOpen": "2026-11-03T17:55+08:00",
+      "notes": 0,
+      "originalTitle": "hack · 2026-11-02",
+      "pages": 9,
+      "progressPct": 100,
+      "series": null,
+      "title": "news57 (hack · 2026-11-02)",
+      "totalReadPages": 4,
+      "totalReadTime": 138
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "106",
+      "lastOpen": "2026-11-03T17:52+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 114,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev3-ft-11326",
+      "totalReadPages": 22,
+      "totalReadTime": 512
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "105",
+      "lastOpen": "2026-11-03T17:42+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 164,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev2-110326for",
+      "totalReadPages": 67,
+      "totalReadTime": 1525
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "104",
+      "lastOpen": "2026-11-03T16:55+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 105,
+      "progressPct": 97.14285714285714,
+      "series": null,
+      "title": "Cev1-110326",
+      "totalReadPages": 64,
+      "totalReadTime": 2242
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "103",
+      "lastOpen": "2026-11-03T14:08+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 100,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev2-for1102",
+      "totalReadPages": 53,
+      "totalReadTime": 2054
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "102",
+      "lastOpen": "2026-11-02T16:39+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 146,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-11-022026",
+      "totalReadPages": 84,
+      "totalReadTime": 3622
+    },
+    {
+      "authors": "N/A",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "101",
+      "lastOpen": "2026-11-02T14:18+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 251,
+      "progressPct": 98.00796812749005,
+      "series": null,
+      "title": "Aphrodite Made Me Do It (Trista Mateer) ",
+      "totalReadPages": 97,
+      "totalReadTime": 1363
+    },
+    {
+      "authors": "N/A",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "100",
+      "lastOpen": "2026-11-01T19:38+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 129,
+      "progressPct": 100,
+      "series": null,
+      "title": "9781408132234.pdf",
+      "totalReadPages": 47,
+      "totalReadTime": 754
+    },
+    {
+      "authors": "Jean-Paul Sartre",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "92",
+      "lastOpen": "2026-11-01T19:21+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 191,
+      "progressPct": 76.96335078534031,
+      "series": null,
+      "title": "Nausea (New Directions Paperbook)",
+      "totalReadPages": 144,
+      "totalReadTime": 5561
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "99",
+      "lastOpen": "2026-11-01T18:35+08:00",
+      "notes": 0,
+      "originalTitle": "HACKER NEWSROOM · 2026-10-29",
+      "pages": 82,
+      "progressPct": 98.78048780487805,
+      "series": null,
+      "title": "news56 (HACKER NEWSROOM · 2026-10-29)",
+      "totalReadPages": 55,
+      "totalReadTime": 1187
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "98",
+      "lastOpen": "2026-11-01T18:15+08:00",
+      "notes": 0,
+      "originalTitle": "COUNTRY · 2026-10-29",
+      "pages": 35,
+      "progressPct": 100,
+      "series": null,
+      "title": "news55 (COUNTRY · 2026-10-29)",
+      "totalReadPages": 25,
+      "totalReadTime": 428
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "97",
+      "lastOpen": "2026-11-01T17:21+08:00",
+      "notes": 0,
+      "originalTitle": "HACKER NEWSROOM · 2026-10-30",
+      "pages": 289,
+      "progressPct": 96.88581314878893,
+      "series": null,
+      "title": "news54 (HACKER NEWSROOM · 2026-10-30)",
+      "totalReadPages": 126,
+      "totalReadTime": 2039
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "96",
+      "lastOpen": "2026-11-01T15:32+08:00",
+      "notes": 0,
+      "originalTitle": "ART＆FASHION · 2026-10-29",
+      "pages": 270,
+      "progressPct": 45.925925925925924,
+      "series": null,
+      "title": "news53 (ART＆FASHION · 2026-10-29)",
+      "totalReadPages": 6,
+      "totalReadTime": 192
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-30",
+      "highlights": 0,
+      "id": "95",
+      "lastOpen": "2026-10-31T23:14+08:00",
+      "notes": 0,
+      "originalTitle": "ART＆FASHION · 2026-10-30",
+      "pages": 661,
+      "progressPct": 15.73373676248109,
+      "series": null,
+      "title": "news52 (ART＆FASHION · 2026-10-30)",
+      "totalReadPages": 66,
+      "totalReadTime": 1629
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "94",
+      "lastOpen": "2026-10-31T11:13+08:00",
+      "notes": 0,
+      "originalTitle": "hack · 2026-10-30",
+      "pages": 317,
+      "progressPct": 100,
+      "series": null,
+      "title": "news51 (hack · 2026-10-30)",
+      "totalReadPages": 105,
+      "totalReadTime": 1046
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "93",
+      "lastOpen": "2026-10-31T10:53+08:00",
+      "notes": 0,
+      "originalTitle": "WORLD · 2026-10-30",
+      "pages": 330,
+      "progressPct": 98.48484848484848,
+      "series": null,
+      "title": "news50 (WORLD · 2026-10-30)",
+      "totalReadPages": 197,
+      "totalReadTime": 4400
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-31",
+      "highlights": 0,
+      "id": "91",
+      "lastOpen": "2026-10-30T23:44+08:00",
+      "notes": 0,
+      "originalTitle": "ART＆FASHION · 2026-10-28",
+      "pages": 785,
+      "progressPct": 0.7643312101910829,
+      "series": null,
+      "title": "news49 (ART＆FASHION · 2026-10-28)",
+      "totalReadPages": 5,
+      "totalReadTime": 242
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "90",
+      "lastOpen": "2026-10-30T15:05+08:00",
+      "notes": 0,
+      "originalTitle": "hack · 2026-10-28",
+      "pages": 347,
+      "progressPct": 99.71181556195965,
+      "series": null,
+      "title": "news48 (hack · 2026-10-28)",
+      "totalReadPages": 166,
+      "totalReadTime": 4392
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-28",
+      "highlights": 0,
+      "id": "89",
+      "lastOpen": "2026-10-28T17:36+08:00",
+      "notes": 0,
+      "originalTitle": "COUNTRY · 2026-10-28",
+      "pages": 371,
+      "progressPct": 100,
+      "series": null,
+      "title": "news47 (COUNTRY · 2026-10-28)",
+      "totalReadPages": 63,
+      "totalReadTime": 1300
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-28",
+      "highlights": 0,
+      "id": "88",
+      "lastOpen": "2026-10-28T16:56+08:00",
+      "notes": 0,
+      "originalTitle": "HACKER NEWSROOM · 2026-10-28",
+      "pages": 462,
+      "progressPct": 99.78354978354979,
+      "series": null,
+      "title": "news46 (HACKER NEWSROOM · 2026-10-28)",
+      "totalReadPages": 147,
+      "totalReadTime": 3384
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "87",
+      "lastOpen": "2026-10-28T11:39+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 160,
+      "progressPct": 81.875,
+      "series": null,
+      "title": "Cev1-102326",
+      "totalReadPages": 74,
+      "totalReadTime": 2256
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "86",
+      "lastOpen": "2026-10-28T10:44+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 175,
+      "progressPct": 99.42857142857143,
+      "series": null,
+      "title": "Cev2-102326",
+      "totalReadPages": 89,
+      "totalReadTime": 1691
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "85",
+      "lastOpen": "2026-10-28T09:54+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 99,
+      "progressPct": 89.8989898989899,
+      "series": null,
+      "title": "Cev3-102626",
+      "totalReadPages": 57,
+      "totalReadTime": 1006
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "84",
+      "lastOpen": "2026-10-28T09:34+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 79,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev2-102626",
+      "totalReadPages": 46,
+      "totalReadTime": 1587
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "83",
+      "lastOpen": "2026-10-27T10:35+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 227,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-102626",
+      "totalReadPages": 86,
+      "totalReadTime": 2829
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "82",
+      "lastOpen": "2026-10-26T09:59+08:00",
+      "notes": 0,
+      "originalTitle": "hack · 2026-10-21",
+      "pages": 158,
+      "progressPct": 100,
+      "series": null,
+      "title": "news45 (hack · 2026-10-21)",
+      "totalReadPages": 99,
+      "totalReadTime": 3151
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "81",
+      "lastOpen": "2026-10-22T10:08+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 196,
+      "progressPct": 98.9795918367347,
+      "series": null,
+      "title": "Cev2-102026",
+      "totalReadPages": 93,
+      "totalReadTime": 2746
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "80",
+      "lastOpen": "2026-10-21T16:46+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 87,
+      "progressPct": 98.85057471264368,
+      "series": null,
+      "title": "Cev1-102026",
+      "totalReadPages": 66,
+      "totalReadTime": 1879
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "79",
+      "lastOpen": "2026-10-21T15:58+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 56,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev3-ft-101926",
+      "totalReadPages": 44,
+      "totalReadTime": 1708
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "78",
+      "lastOpen": "2026-10-20T14:02+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 129,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev2-1019",
+      "totalReadPages": 105,
+      "totalReadTime": 3660
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "77",
+      "lastOpen": "2026-10-19T17:05+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 98,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-101626",
+      "totalReadPages": 71,
+      "totalReadTime": 2643
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "76",
+      "lastOpen": "2026-10-19T14:40+08:00",
+      "notes": 0,
+      "originalTitle": "COUNTRY · 2026-10-13",
+      "pages": 153,
+      "progressPct": 60.130718954248366,
+      "series": null,
+      "title": "news44 (COUNTRY · 2026-10-13)",
+      "totalReadPages": 63,
+      "totalReadTime": 1097
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "75",
+      "lastOpen": "2026-10-16T12:00+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 99,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev3-101426",
+      "totalReadPages": 76,
+      "totalReadTime": 2253
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "74",
+      "lastOpen": "2026-10-16T11:08+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 125,
+      "progressPct": 98.4,
+      "series": null,
+      "title": "Cev2-101426",
+      "totalReadPages": 89,
+      "totalReadTime": 2484
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "73",
+      "lastOpen": "2026-10-14T18:38+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 87,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cec1-101426",
+      "totalReadPages": 74,
+      "totalReadTime": 2427
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-27",
+      "highlights": 0,
+      "id": "72",
+      "lastOpen": "2026-10-14T09:52+08:00",
+      "notes": 0,
+      "originalTitle": "ART＆FASHION · 2026-10-13",
+      "pages": 369,
+      "progressPct": 31.16531165311653,
+      "series": null,
+      "title": "news43 (ART＆FASHION · 2026-10-13)",
+      "totalReadPages": 98,
+      "totalReadTime": 2972
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "71",
+      "lastOpen": "2026-10-13T18:18+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 114,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-101326",
+      "totalReadPages": 78,
+      "totalReadTime": 2735
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "70",
+      "lastOpen": "2026-10-13T13:53+08:00",
+      "notes": 0,
+      "originalTitle": "未分类 · 2026-10-10",
+      "pages": 202,
+      "progressPct": 100,
+      "series": null,
+      "title": "news42 (未分类 · 2026-10-10)",
+      "totalReadPages": 72,
+      "totalReadTime": 1662
+    },
+    {
+      "authors": "N/A",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "69",
+      "lastOpen": "2026-10-12T11:13+08:00",
+      "notes": 0,
+      "originalTitle": "18bc36b7-cace-4940-ac2e-c630a961cbf9",
+      "pages": 1,
+      "progressPct": null,
+      "series": null,
+      "title": "unknown9 (18bc36b7-cace-4940-ac2e-c630a961cbf9)",
+      "totalReadPages": 0,
+      "totalReadTime": 0
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "68",
+      "lastOpen": "2026-10-12T11:12+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 142,
+      "progressPct": 97.88732394366197,
+      "series": null,
+      "title": "Cev2-1012-26",
+      "totalReadPages": 67,
+      "totalReadTime": 1454
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-31",
+      "highlights": 0,
+      "id": "67",
+      "lastOpen": "2026-10-12T10:42+08:00",
+      "notes": 0,
+      "originalTitle": "ART＆FASHION · 2026-10-10",
+      "pages": 731,
+      "progressPct": 0.13679890560875513,
+      "series": null,
+      "title": "news41 (ART＆FASHION · 2026-10-10)",
+      "totalReadPages": 1,
+      "totalReadTime": 6
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "66",
+      "lastOpen": "2026-10-12T10:41+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 133,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev1-1012-26",
+      "totalReadPages": 71,
+      "totalReadTime": 1302
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "65",
+      "lastOpen": "2026-10-12T10:15+08:00",
+      "notes": 0,
+      "originalTitle": "未分类 · 2026-10-02",
+      "pages": 265,
+      "progressPct": 96.60377358490567,
+      "series": null,
+      "title": "news40 (未分类 · 2026-10-02)",
+      "totalReadPages": 137,
+      "totalReadTime": 2394
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "64",
+      "lastOpen": "2026-10-11T18:18+08:00",
+      "notes": 0,
+      "originalTitle": "COUNTRY · 2026-10-04",
+      "pages": 68,
+      "progressPct": 100,
+      "series": null,
+      "title": "news39 (COUNTRY · 2026-10-04)",
+      "totalReadPages": 52,
+      "totalReadTime": 958
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "63",
+      "lastOpen": "2026-10-10T21:08+08:00",
+      "notes": 0,
+      "originalTitle": "未分类 · 2026-10-04",
+      "pages": 174,
+      "progressPct": 100,
+      "series": null,
+      "title": "news38 (未分类 · 2026-10-04)",
+      "totalReadPages": 111,
+      "totalReadTime": 1385
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "62",
+      "lastOpen": "2026-10-10T20:13+08:00",
+      "notes": 0,
+      "originalTitle": "ART＆FASHION · 2026-10-04",
+      "pages": 174,
+      "progressPct": 100,
+      "series": null,
+      "title": "news37 (ART＆FASHION · 2026-10-04)",
+      "totalReadPages": 92,
+      "totalReadTime": 1680
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "61",
+      "lastOpen": "2026-10-10T18:21+08:00",
+      "notes": 0,
+      "originalTitle": "ART＆FASHION · 2026-10-05",
+      "pages": 153,
+      "progressPct": 100,
+      "series": null,
+      "title": "news36 (ART＆FASHION · 2026-10-05)",
+      "totalReadPages": 51,
+      "totalReadTime": 1251
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "60",
+      "lastOpen": "2026-10-10T17:17+08:00",
+      "notes": 0,
+      "originalTitle": "未分类 · 2026-10-05",
+      "pages": 117,
+      "progressPct": 98.29059829059828,
+      "series": null,
+      "title": "news35 (未分类 · 2026-10-05)",
+      "totalReadPages": 30,
+      "totalReadTime": 787
+    },
+    {
+      "authors": "cjw",
+      "estFinishedAt": "2026-12-26",
+      "highlights": 0,
+      "id": "59",
+      "lastOpen": "2026-10-10T16:55+08:00",
+      "notes": 0,
+      "originalTitle": "WORLD · 2026-10-05",
+      "pages": 31,
+      "progressPct": 100,
+      "series": null,
+      "title": "news34 (WORLD · 2026-10-05)",
+      "totalReadPages": 22,
+      "totalReadTime": 462
+    }
+  ],
+  "current": {
+    "authors": "cev",
+    "estFinishedAt": "2026-12-27",
+    "highlights": 0,
+    "id": "158",
+    "lastOpen": "2026-12-25T17:31+08:00",
+    "notes": 0,
+    "originalTitle": null,
+    "pages": 285,
+    "progressPct": 11.228070175438596,
+    "series": null,
+    "title": "Cev4cwc-122526",
+    "totalReadPages": 20,
+    "totalReadTime": 687
+  },
+  "daily": [
+    {
+      "d": "2026-09-03",
+      "p": 4,
+      "s": 68
+    },
+    {
+      "d": "2026-09-04",
+      "p": 418,
+      "s": 8391
+    },
+    {
+      "d": "2026-09-05",
+      "p": 199,
+      "s": 4525
+    },
+    {
+      "d": "2026-09-06",
+      "p": 171,
+      "s": 3937
+    },
+    {
+      "d": "2026-09-07",
+      "p": 284,
+      "s": 6627
+    },
+    {
+      "d": "2026-09-08",
+      "p": 283,
+      "s": 5807
+    },
+    {
+      "d": "2026-09-09",
+      "p": 303,
+      "s": 6328
+    },
+    {
+      "d": "2026-09-10",
+      "p": 323,
+      "s": 6498
+    },
+    {
+      "d": "2026-09-11",
+      "p": 192,
+      "s": 3823
+    },
+    {
+      "d": "2026-09-14",
+      "p": 338,
+      "s": 6749
+    },
+    {
+      "d": "2026-09-15",
+      "p": 46,
+      "s": 1593
+    },
+    {
+      "d": "2026-09-22",
+      "p": 1,
+      "s": 120
+    },
+    {
+      "d": "2026-09-23",
+      "p": 64,
+      "s": 1961
+    },
+    {
+      "d": "2026-09-24",
+      "p": 105,
+      "s": 3521
+    },
+    {
+      "d": "2026-09-28",
+      "p": 266,
+      "s": 7297
+    },
+    {
+      "d": "2026-09-29",
+      "p": 189,
+      "s": 6099
+    },
+    {
+      "d": "2026-09-30",
+      "p": 113,
+      "s": 3935
+    },
+    {
+      "d": "2026-10-01",
+      "p": 178,
+      "s": 3132
+    },
+    {
+      "d": "2026-10-02",
+      "p": 270,
+      "s": 7039
+    },
+    {
+      "d": "2026-10-03",
+      "p": 6,
+      "s": 341
+    },
+    {
+      "d": "2026-10-04",
+      "p": 38,
+      "s": 1229
+    },
+    {
+      "d": "2026-10-05",
+      "p": 305,
+      "s": 7037
+    },
+    {
+      "d": "2026-10-07",
+      "p": 2,
+      "s": 156
+    },
+    {
+      "d": "2026-10-08",
+      "p": 49,
+      "s": 1699
+    },
+    {
+      "d": "2026-10-09",
+      "p": 52,
+      "s": 1951
+    },
+    {
+      "d": "2026-10-10",
+      "p": 354,
+      "s": 6208
+    },
+    {
+      "d": "2026-10-11",
+      "p": 124,
+      "s": 1890
+    },
+    {
+      "d": "2026-10-12",
+      "p": 187,
+      "s": 3736
+    },
+    {
+      "d": "2026-10-13",
+      "p": 157,
+      "s": 4609
+    },
+    {
+      "d": "2026-10-14",
+      "p": 203,
+      "s": 6088
+    },
+    {
+      "d": "2026-10-15",
+      "p": 30,
+      "s": 681
+    },
+    {
+      "d": "2026-10-16",
+      "p": 173,
+      "s": 4196
+    },
+    {
+      "d": "2026-10-19",
+      "p": 83,
+      "s": 3176
+    },
+    {
+      "d": "2026-10-20",
+      "p": 113,
+      "s": 3345
+    },
+    {
+      "d": "2026-10-21",
+      "p": 122,
+      "s": 3950
+    },
+    {
+      "d": "2026-10-22",
+      "p": 150,
+      "s": 3848
+    },
+    {
+      "d": "2026-10-23",
+      "p": 21,
+      "s": 737
+    },
+    {
+      "d": "2026-10-26",
+      "p": 36,
+      "s": 1323
+    },
+    {
+      "d": "2026-10-27",
+      "p": 103,
+      "s": 3123
+    },
+    {
+      "d": "2026-10-28",
+      "p": 500,
+      "s": 11071
+    },
+    {
+      "d": "2026-10-29",
+      "p": 130,
+      "s": 3068
+    },
+    {
+      "d": "2026-10-30",
+      "p": 21,
+      "s": 923
+    },
+    {
+      "d": "2026-10-31",
+      "p": 437,
+      "s": 9917
+    },
+    {
+      "d": "2026-11-01",
+      "p": 448,
+      "s": 8482
+    },
+    {
+      "d": "2026-11-02",
+      "p": 105,
+      "s": 3998
+    },
+    {
+      "d": "2026-11-03",
+      "p": 213,
+      "s": 6464
+    },
+    {
+      "d": "2026-11-04",
+      "p": 117,
+      "s": 3102
+    },
+    {
+      "d": "2026-11-06",
+      "p": 105,
+      "s": 2770
+    },
+    {
+      "d": "2026-11-09",
+      "p": 145,
+      "s": 5510
+    },
+    {
+      "d": "2026-11-11",
+      "p": 352,
+      "s": 9467
+    },
+    {
+      "d": "2026-11-14",
+      "p": 31,
+      "s": 867
+    },
+    {
+      "d": "2026-11-16",
+      "p": 375,
+      "s": 6269
+    },
+    {
+      "d": "2026-11-17",
+      "p": 86,
+      "s": 4595
+    },
+    {
+      "d": "2026-11-18",
+      "p": 42,
+      "s": 2142
+    },
+    {
+      "d": "2026-11-19",
+      "p": 25,
+      "s": 604
+    },
+    {
+      "d": "2026-11-20",
+      "p": 447,
+      "s": 13622
+    },
+    {
+      "d": "2026-11-23",
+      "p": 20,
+      "s": 1136
+    },
+    {
+      "d": "2026-11-24",
+      "p": 164,
+      "s": 6057
+    },
+    {
+      "d": "2026-11-25",
+      "p": 76,
+      "s": 2402
+    },
+    {
+      "d": "2026-11-27",
+      "p": 3,
+      "s": 163
+    },
+    {
+      "d": "2026-11-30",
+      "p": 27,
+      "s": 701
+    },
+    {
+      "d": "2026-12-01",
+      "p": 276,
+      "s": 9638
+    },
+    {
+      "d": "2026-12-02",
+      "p": 186,
+      "s": 7278
+    },
+    {
+      "d": "2026-12-03",
+      "p": 3,
+      "s": 282
+    },
+    {
+      "d": "2026-12-10",
+      "p": 68,
+      "s": 1343
+    },
+    {
+      "d": "2026-12-14",
+      "p": 352,
+      "s": 9745
+    },
+    {
+      "d": "2026-12-15",
+      "p": 197,
+      "s": 7134
+    },
+    {
+      "d": "2026-12-16",
+      "p": 249,
+      "s": 7131
+    },
+    {
+      "d": "2026-12-17",
+      "p": 74,
+      "s": 1814
+    },
+    {
+      "d": "2026-12-18",
+      "p": 57,
+      "s": 1470
+    },
+    {
+      "d": "2026-12-19",
+      "p": 186,
+      "s": 3729
+    },
+    {
+      "d": "2026-12-21",
+      "p": 135,
+      "s": 5584
+    },
+    {
+      "d": "2026-12-22",
+      "p": 47,
+      "s": 2409
+    },
+    {
+      "d": "2026-12-23",
+      "p": 89,
+      "s": 4321
+    },
+    {
+      "d": "2026-12-24",
+      "p": 266,
+      "s": 4969
+    },
+    {
+      "d": "2026-12-25",
+      "p": 253,
+      "s": 5360
+    }
+  ],
+  "dataVersion": "e820a53f4292",
+  "hourly": [
+    {
+      "h": 0,
+      "s": 1236
+    },
+    {
+      "h": 1,
+      "s": 0
+    },
+    {
+      "h": 2,
+      "s": 0
+    },
+    {
+      "h": 3,
+      "s": 0
+    },
+    {
+      "h": 4,
+      "s": 0
+    },
+    {
+      "h": 5,
+      "s": 459
+    },
+    {
+      "h": 6,
+      "s": 1113
+    },
+    {
+      "h": 7,
+      "s": 4123
+    },
+    {
+      "h": 8,
+      "s": 8192
+    },
+    {
+      "h": 9,
+      "s": 36479
+    },
+    {
+      "h": 10,
+      "s": 37016
+    },
+    {
+      "h": 11,
+      "s": 37525
+    },
+    {
+      "h": 12,
+      "s": 27889
+    },
+    {
+      "h": 13,
+      "s": 16715
+    },
+    {
+      "h": 14,
+      "s": 25889
+    },
+    {
+      "h": 15,
+      "s": 23786
+    },
+    {
+      "h": 16,
+      "s": 33711
+    },
+    {
+      "h": 17,
+      "s": 23426
+    },
+    {
+      "h": 18,
+      "s": 21370
+    },
+    {
+      "h": 19,
+      "s": 5941
+    },
+    {
+      "h": 20,
+      "s": 4837
+    },
+    {
+      "h": 21,
+      "s": 5512
+    },
+    {
+      "h": 22,
+      "s": 4615
+    },
+    {
+      "h": 23,
+      "s": 2476
+    }
+  ],
+  "lastIngestPath": "koreader-push",
+  "monthly": [
+    {
+      "m": "2026-09",
+      "p": 3299,
+      "s": 77279
+    },
+    {
+      "m": "2026-10",
+      "p": 3844,
+      "s": 94473
+    },
+    {
+      "m": "2026-11",
+      "p": 2781,
+      "s": 78351
+    },
+    {
+      "m": "2026-12",
+      "p": 2438,
+      "s": 72207
+    }
+  ],
+  "schemaVersion": 1,
+  "totals": {
+    "booksFinished": 2,
+    "booksStarted": 100,
+    "pagesTurned": 7820,
+    "readSeconds": 222278
+  }
+}

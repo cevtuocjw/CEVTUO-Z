@@ -1,0 +1,663 @@
+{
+  "collection": "COOF2026",
+  "collections": [
+    {
+      "count": 187,
+      "latestAt": "2026-12-27",
+      "name": "COOF2026",
+      "path": "data/coof/COOF2026/index.json"
+    },
+    {
+      "count": 204,
+      "latestAt": "2025-12-29",
+      "name": "COOF2025",
+      "path": "data/coof/COOF2025/index.json"
+    },
+    {
+      "count": 152,
+      "latestAt": "2024-12-31",
+      "name": "COOF2024",
+      "path": "data/coof/COOF2024/index.json"
+    },
+    {
+      "count": 145,
+      "latestAt": "2023-12-24",
+      "name": "COOF2023",
+      "path": "data/coof/COOF2023/index.json"
+    },
+    {
+      "count": 236,
+      "latestAt": "2022-12-26",
+      "name": "COOF2022",
+      "path": "data/coof/COOF2022/index.json"
+    },
+    {
+      "count": 107,
+      "latestAt": "2021-12-01",
+      "name": "COOF2021",
+      "path": "data/coof/COOF2021/index.json"
+    },
+    {
+      "count": 216,
+      "latestAt": "2020-12-30",
+      "name": "COOF2020",
+      "path": "data/coof/COOF2020/index.json"
+    }
+  ],
+  "counts": {
+    "rated": 0,
+    "total": 187
+  },
+  "dataVersion": "c316fece5f3f",
+  "genres": [
+    {
+      "count": 134,
+      "name": "剧情"
+    },
+    {
+      "count": 37,
+      "name": "喜剧"
+    },
+    {
+      "count": 31,
+      "name": "惊悚"
+    },
+    {
+      "count": 24,
+      "name": "犯罪"
+    },
+    {
+      "count": 21,
+      "name": "动作"
+    },
+    {
+      "count": 16,
+      "name": "爱情"
+    },
+    {
+      "count": 16,
+      "name": "纪录片"
+    },
+    {
+      "count": 12,
+      "name": "传记"
+    },
+    {
+      "count": 11,
+      "name": "科幻"
+    },
+    {
+      "count": 10,
+      "name": "悬疑"
+    },
+    {
+      "count": 9,
+      "name": "历史"
+    },
+    {
+      "count": 9,
+      "name": "奇幻"
+    },
+    {
+      "count": 8,
+      "name": "冒险"
+    },
+    {
+      "count": 7,
+      "name": "音乐"
+    },
+    {
+      "count": 6,
+      "name": "同性"
+    },
+    {
+      "count": 6,
+      "name": "战争"
+    },
+    {
+      "count": 5,
+      "name": "动画"
+    },
+    {
+      "count": 5,
+      "name": "恐怖"
+    },
+    {
+      "count": 4,
+      "name": "短片"
+    },
+    {
+      "count": 2,
+      "name": "家庭"
+    },
+    {
+      "count": 2,
+      "name": "情色"
+    },
+    {
+      "count": 2,
+      "name": "歌舞"
+    },
+    {
+      "count": 2,
+      "name": "运动"
+    },
+    {
+      "count": 1,
+      "name": "歌舞剧"
+    },
+    {
+      "count": 1,
+      "name": "舞蹈"
+    }
+  ],
+  "hero": {
+    "cast": [],
+    "collection": "COOF2026",
+    "country": [
+      "英国",
+      "爱尔兰",
+      "塞浦路斯"
+    ],
+    "director": [],
+    "genres": [
+      "剧情",
+      "喜剧"
+    ],
+    "id": "44309462-a4af-8138-95cc-d918034bde3c",
+    "mediaType": "影",
+    "note": null,
+    "order": 188,
+    "poster": "data/coof/posters/44309462-a4af-8138-95cc-d918034bde3c.jpg",
+    "rating": null,
+    "runtimeMin": 102,
+    "status": "watched",
+    "title": "500英里 500 Miles",
+    "watchedAt": "2026-12-27",
+    "year": 2026
+  },
+  "recent": [
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "英国",
+        "爱尔兰",
+        "塞浦路斯"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "id": "44309462-a4af-8138-95cc-d918034bde3c",
+      "mediaType": "影",
+      "note": null,
+      "order": 188,
+      "poster": "data/coof/posters/44309462-a4af-8138-95cc-d918034bde3c.jpg",
+      "rating": null,
+      "runtimeMin": 102,
+      "status": "watched",
+      "title": "500英里 500 Miles",
+      "watchedAt": "2026-12-27",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "英国",
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情"
+      ],
+      "id": "44309462-a4af-815f-817c-ff81ad0c66b1",
+      "mediaType": "影",
+      "note": null,
+      "order": 187,
+      "poster": "data/coof/posters/44309462-a4af-815f-817c-ff81ad0c66b1.jpg",
+      "rating": null,
+      "runtimeMin": 114,
+      "status": "watched",
+      "title": "再见琼 Goodbye June",
+      "watchedAt": "2026-12-27",
+      "year": 2025
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国",
+        "日本"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "悬疑",
+        "惊悚"
+      ],
+      "id": "44309462-a4af-810f-913b-dfdc6dc87c9f",
+      "mediaType": "影",
+      "note": null,
+      "order": 186,
+      "poster": "data/coof/posters/44309462-a4af-810f-913b-dfdc6dc87c9f.jpg",
+      "rating": null,
+      "runtimeMin": 133,
+      "status": "watched",
+      "title": "天国与地狱 Highest 2 Lowest",
+      "watchedAt": "2026-12-27",
+      "year": 2025
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情"
+      ],
+      "id": "44309462-a4af-818b-ba17-caf70626d36b",
+      "mediaType": "影",
+      "note": null,
+      "order": 185,
+      "poster": "data/coof/posters/44309462-a4af-818b-ba17-caf70626d36b.jpg",
+      "rating": null,
+      "runtimeMin": 120,
+      "status": "watched",
+      "title": "迷鼠 Mouse",
+      "watchedAt": "2026-12-27",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国",
+        "法国"
+      ],
+      "director": [],
+      "genres": [
+        "喜剧",
+        "惊悚",
+        "犯罪"
+      ],
+      "id": "44309462-a4af-812a-acd6-c0aea04585ff",
+      "mediaType": "影",
+      "note": null,
+      "order": 184,
+      "poster": "data/coof/posters/44309462-a4af-812a-acd6-c0aea04585ff.jpg",
+      "rating": null,
+      "runtimeMin": 89,
+      "status": "watched",
+      "title": "画廊主 The Gallerist",
+      "watchedAt": "2026-12-27",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "历史",
+        "战争"
+      ],
+      "id": "44209462-a4af-8141-9c39-ed8716c9ecb3",
+      "mediaType": "影",
+      "note": null,
+      "order": 183,
+      "poster": "data/coof/posters/44209462-a4af-8141-9c39-ed8716c9ecb3.jpg",
+      "rating": null,
+      "runtimeMin": 127,
+      "status": "watched",
+      "title": "蚊子杯：最后一役 The Mosquito Bowl",
+      "watchedAt": "2026-12-27",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "id": "44209462-a4af-81a2-bb7a-e1a0896b553e",
+      "mediaType": "影",
+      "note": null,
+      "order": 182,
+      "poster": "data/coof/posters/44209462-a4af-81a2-bb7a-e1a0896b553e.jpg",
+      "rating": null,
+      "runtimeMin": 120,
+      "status": "watched",
+      "title": "穿普拉达的女王2 The Devil Wears Prada 2",
+      "watchedAt": "2026-12-26",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "加拿大",
+        "匈牙利"
+      ],
+      "director": [],
+      "genres": [
+        "剧情"
+      ],
+      "id": "43b09462-a4af-81bb-97b4-fef2d09e6925",
+      "mediaType": "影",
+      "note": null,
+      "order": 181,
+      "poster": "data/coof/posters/43b09462-a4af-81bb-97b4-fef2d09e6925.jpg",
+      "rating": null,
+      "runtimeMin": 91,
+      "status": "watched",
+      "title": "蓝鹭 Blue Heron",
+      "watchedAt": "2026-12-19",
+      "year": 2025
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "动作",
+        "惊悚",
+        "犯罪"
+      ],
+      "id": "42009462-a4af-815f-af9f-d4423748d27a",
+      "mediaType": "影",
+      "note": null,
+      "order": 180,
+      "poster": "data/coof/posters/42009462-a4af-815f-af9f-d4423748d27a.jpg",
+      "rating": null,
+      "runtimeMin": 107,
+      "status": "watched",
+      "title": "不择手段 By Any Means",
+      "watchedAt": "2026-11-22",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "法国",
+        "比利时"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "音乐",
+        "传记"
+      ],
+      "id": "41f09462-a4af-81f9-a205-f88fa1120210",
+      "mediaType": "影",
+      "note": null,
+      "order": 179,
+      "poster": "data/coof/posters/41f09462-a4af-81f9-a205-f88fa1120210.jpg",
+      "rating": null,
+      "runtimeMin": 120,
+      "status": "watched",
+      "title": "博莱罗 Boléro",
+      "watchedAt": "2026-11-21",
+      "year": 2024
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "英国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "犯罪"
+      ],
+      "id": "41109462-a4af-8125-8a26-dbe783755cb6",
+      "mediaType": "剧",
+      "note": "BBC",
+      "order": 178,
+      "poster": "data/coof/posters/41109462-a4af-8125-8a26-dbe783755cb6.jpg",
+      "rating": null,
+      "runtimeMin": 60,
+      "status": "watched",
+      "title": "警之光 第四季 Blue Lights Season 4",
+      "watchedAt": "2026-11-07",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "罗马尼亚",
+        "法国",
+        "挪威",
+        "丹麦",
+        "芬兰",
+        "瑞典"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "惊悚"
+      ],
+      "id": "40409462-a4af-813a-ae41-e26aea3c3e7e",
+      "mediaType": "影",
+      "note": null,
+      "order": 177,
+      "poster": "data/coof/posters/40409462-a4af-813a-ae41-e26aea3c3e7e.jpg",
+      "rating": null,
+      "runtimeMin": 146,
+      "status": "watched",
+      "title": "峡湾 Fjord",
+      "watchedAt": "2026-10-25",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "瑞士",
+        "比利时"
+      ],
+      "director": [],
+      "genres": [
+        "剧情"
+      ],
+      "id": "40209462-a4af-8102-83c8-d88afdc07b83",
+      "mediaType": "影",
+      "note": null,
+      "order": 176,
+      "poster": "data/coof/posters/40209462-a4af-8102-83c8-d88afdc07b83.jpg",
+      "rating": null,
+      "runtimeMin": 101,
+      "status": "watched",
+      "title": "工作的人 Ceux qui travaillent",
+      "watchedAt": "2026-10-23",
+      "year": 2018
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "意大利",
+        "法国"
+      ],
+      "director": [],
+      "genres": [
+        "历史"
+      ],
+      "id": "3fc09462-a4af-81d7-8de9-e7d7659d2578",
+      "mediaType": "影",
+      "note": "第56届意大利大卫奖获奖名单",
+      "order": 175,
+      "poster": "data/coof/posters/3fc09462-a4af-81d7-8de9-e7d7659d2578.jpg",
+      "rating": null,
+      "runtimeMin": 204,
+      "status": "watched",
+      "title": "我们相信 Noi credevamo",
+      "watchedAt": "2026-10-17",
+      "year": 2010
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "德国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情"
+      ],
+      "id": "3fc09462-a4af-815f-b629-e043d3163167",
+      "mediaType": "影",
+      "note": "黑塞",
+      "order": 174,
+      "poster": "data/coof/posters/3fc09462-a4af-815f-b629-e043d3163167.jpg",
+      "rating": null,
+      "runtimeMin": 110,
+      "status": "watched",
+      "title": "纳尔齐斯与歌尔德蒙 Narziss und Goldmund",
+      "watchedAt": "2026-10-17",
+      "year": 2020
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "德国",
+        "意大利",
+        "西班牙",
+        "英国",
+        "美国",
+        "加拿大"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "喜剧",
+        "惊悚"
+      ],
+      "id": "3f709462-a4af-814f-8624-cb402b724c38",
+      "mediaType": "影",
+      "note": null,
+      "order": 173,
+      "poster": "data/coof/posters/3f709462-a4af-814f-8624-cb402b724c38.jpg",
+      "rating": null,
+      "runtimeMin": 95,
+      "status": "watched",
+      "title": "蔷薇修剪术 Rosebush Pruning",
+      "watchedAt": "2026-10-12",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国",
+        "英国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情"
+      ],
+      "id": "3f209462-a4af-81b0-a4ca-cc06c9e4a0e6",
+      "mediaType": "影",
+      "note": null,
+      "order": 172,
+      "poster": "data/coof/posters/3f209462-a4af-81b0-a4ca-cc06c9e4a0e6.jpg",
+      "rating": null,
+      "runtimeMin": 108,
+      "status": "watched",
+      "title": "弗洛伊德的最后一会 Freud's Last Session",
+      "watchedAt": "2026-10-07",
+      "year": 2023
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "日本"
+      ],
+      "director": [],
+      "genres": [
+        "剧情"
+      ],
+      "id": "3f209462-a4af-812b-97b9-d59207b417ff",
+      "mediaType": "影",
+      "note": null,
+      "order": 171,
+      "poster": "data/coof/posters/3f209462-a4af-812b-97b9-d59207b417ff.jpg",
+      "rating": null,
+      "runtimeMin": 95,
+      "status": "watched",
+      "title": "富士子 Fujiko",
+      "watchedAt": "2026-10-07",
+      "year": 2026
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "法国",
+        "波兰",
+        "英国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "悬疑",
+        "惊悚"
+      ],
+      "id": "3f209462-a4af-814d-b0ff-d0cbb2a6817e",
+      "mediaType": "影",
+      "note": null,
+      "order": 170,
+      "poster": "data/coof/posters/3f209462-a4af-814d-b0ff-d0cbb2a6817e.jpg",
+      "rating": null,
+      "runtimeMin": 84,
+      "status": "watched",
+      "title": "La femme du Vème",
+      "watchedAt": "2026-10-07",
+      "year": 2011
+    },
+    {
+      "cast": [],
+      "collection": "COOF2026",
+      "country": [
+        "美国"
+      ],
+      "director": [],
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "id": "3f209462-a4af-8115-ae30-ee743785f284",
+      "mediaType": "影",
+      "note": null,
+      "order": 169,
+      "poster": "data/coof/posters/3f209462-a4af-8115-ae30-ee743785f284.jpg",
+      "rating": null,
+      "runtimeMin": 150,
+      "status": "watched",
+      "title": "巴黎圣母院 The Hunchback of Notre Dame",
+      "watchedAt": "2026-10-07",
+      "year": 1982
+    }
+  ],
+  "schemaVersion": 1
+}

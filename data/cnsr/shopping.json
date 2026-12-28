@@ -1,0 +1,291 @@
+{
+ "source": "shopping",
+ "label": "Shopping",
+ "notionId": "3dff24c4e01f496d86b5a7fb5b3b133b",
+ "window": "最近 5 个 @日期",
+ "updatedAt": "2026-12-27T12:27+08:00",
+ "counts": {
+  "days": 5,
+  "lines": 32,
+  "hidden": 11,
+  "links": 8,
+  "images": 2,
+  "skippedSubtrees": 0
+ },
+ "entries": [
+  {
+   "id": "44109462-a4af-81e2-a69a-f0783e6cf432",
+   "date": "2026-12-25",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "“1”瞬永恒 索尼发布黑卡®系列全画幅新旗舰RX1R III",
+     "links": [
+      {
+       "t": "“1”瞬永恒 索尼发布黑卡®系列全画幅新旗舰RX1R III",
+       "href": "https://www.sony.com.cn/content/sonyportal/zh-cn/cms/newscenter/product/2025/20250716-1.html",
+       "title": "“1”瞬永恒 索尼发布黑卡®系列全画幅新旗舰RX1R III",
+       "desc": "索尼（Sony）在中国网站，全面介绍Sony公司的各项业务.提供丰富的产品信息，包括数码相机，摄像机，笔记本电脑，电视系列，影音产品等以及售后服务和购买服务"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "设计工作室 Atelier Oï",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "法国历史悠久的珐琅工坊 Longwy",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "消弭艺术与器物、观赏与使用之间的边界",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "cassandre candle 861759RDTBR1000",
+     "links": [
+      {
+       "t": "cassandre candle 861759RDTBR1000",
+       "href": "https://www.ysl.com/en-gb/pr/cassandre-candle-861759RDTBR1000.html"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "Scotch and Soda | Designer Apparel & Accessories",
+     "links": [
+      {
+       "t": "Scotch and Soda | Designer Apparel & Accessories",
+       "href": "https://www.scotchandsoda.com/",
+       "title": "Scotch and Soda | Designer Apparel & Accessories",
+       "desc": "Discover men’s and women’s clothing from Scotch & Soda. Thoughtfully designed apparel, accessories, and denim with premium fabrics and modern style, inspired by Amsterdam."
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "PowerShot TX1 - Canon Camera Museum",
+     "links": [
+      {
+       "t": "PowerShot TX1 - Canon Camera Museum",
+       "href": "https://global.canon/en/c-museum/product/dcc541.html",
+       "title": "PowerShot TX1 - Canon Camera Museum",
+       "desc": "Here, you can find out about Canon"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "加拿大牛仔品牌 Naked & Famous 推出的 “Sumi Ink Coated Selvedge” 系列",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [
+    {
+     "src": "data/cnsr/img/44109462a4af81bcb7f7f7a814ef490e.jpg",
+     "caption": ""
+    }
+   ],
+   "imagesSeen": 1
+  },
+  {
+   "id": "43f09462-a4af-8114-97c1-f77c3f94e383",
+   "date": "2026-12-23",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "巴黎的精品店 Colette、伦敦的设计商店 The Conran Shop，以及洛杉矶的独立书店 Book Soup",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "法国老牌面料公司 Pierre Frey",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [],
+   "imagesSeen": 0
+  },
+  {
+   "id": "43e09462-a4af-811a-a280-d6b4dde05c1b",
+   "date": "2026-12-22",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "• Where to browse/shop: Visit the ANTEPRIMA official site for collections and brand stories, or the ANTEPRIMA Official eShop for wirebags, shoulder/crossbody styles, and seasonal pieces.",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "• Signature pieces: The Wirebag (first released in 1998), crafted from lightweight hand-knit wire and high-tech materials, plus seasonal bags, charms, and apparel.",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "• Overview: Founded and creatively directed by Izumi Ogino, blending Italian roots with Japanese sensibility and minimalist knitwear.",
+     "links": []
+    },
+    {
+     "k": "numbered_list_item",
+     "t": "ANTEPRIMA (Fashion Brand)",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Anteprima most commonly refers to an Italian luxury fashion label famous for its hand-knit Wirebag (also meaning \"preview\" in Italian), though it's also the name of a well-known rustic Italian restaurant in Chicago.",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "ANTEPRIMA",
+     "links": [
+      {
+       "t": "ANTEPRIMA",
+       "href": "https://en.anteprima.com/",
+       "title": "ANTEPRIMA",
+       "desc": "Enter the world of Italian luxury brand ANTEPRIMA. View the latest collection - leather bags, accessories, our signature wirebag."
+      }
+     ]
+    }
+   ],
+   "more": 0,
+   "images": [],
+   "imagesSeen": 0
+  },
+  {
+   "id": "43909462-a4af-8163-88a0-ec9168c5d92d",
+   "date": "2026-12-17",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "et vous vintage",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "LIT Tiny Retro Camer",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "宝洁正在回到美妆并购的牌桌上。12月16日，宝洁在官网披露计划收购美国皮肤学级功效品牌DRMTLGY",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "伦敦限定Avestan",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "clinique la prairie 瑞泊妮",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "BetterBe",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [
+    {
+     "src": "data/cnsr/img/43909462a4af81e1bff0f72001c6e788.jpg",
+     "caption": ""
+    }
+   ],
+   "imagesSeen": 1
+  },
+  {
+   "id": "43809462-a4af-81a6-8879-c1663039af41",
+   "date": "2026-12-16",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "XTEINK | World's First Magnetic Pocket eReader",
+     "links": [
+      {
+       "t": "XTEINK | World's First Magnetic Pocket eReader",
+       "href": "https://www.xteink.com/?from=xtcloud&position=nav_logo",
+       "title": "XTEINK | World's First Magnetic Pocket eReader",
+       "desc": "Discover XTEINK: the ultimate ultra-thin, paper-like mini eReader. Lightweight, portable & easy on the eyes."
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "Home Page | Amarelli",
+     "links": [
+      {
+       "t": "Home Page | Amarelli",
+       "href": "https://www.amarelli.it/en/",
+       "title": "Home Page | Amarelli",
+       "desc": "Our ProductsThe italian liquorice famous in the world, since 1731Discover moreA Long HistoryThe italian liquorice famous in the world, since 1731Find out more Precedente Successivo The Production A co"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "Angelini Design - 阿马瑞利：全新风味",
+     "links": [
+      {
+       "t": "Angelini Design - 阿马瑞利：全新风味",
+       "href": "https://www.angelinidesign.com/cn/works/amarelli-the-new-look-of-flavor",
+       "title": "Angelini Design - 阿马瑞利：全新风味",
+       "desc": "自1731年以来，阿马瑞利（Amarelli）坚持选取最优质的甘草根原料，以打造其无与伦比、令人惊艳的独家产品：这也使得该品牌成为了意大利风味和精湛工艺的象征。 香甜或浓郁，纯粹或调味，每一颗来自阿马瑞利的甘草糖都有一个属于自己的悠久故事。 如今，这一百年品牌首次尝试一次性展示旗下十种不同的产品品类，并采用了品牌所从未尝试过的特别材质进行了包装。 这一项目的核心在于如何使用纸板来替代铝制品制作糖果"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "把食品品牌 Impossible Foods（植物肉）和 Chupa Chups 混在一起的说法，但两者没有直接关系。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "联名/恶搞/山寨商品名；",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "快闪活动或社交媒体挑战；",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "限定口味/限定包装；",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "如果你是在电商/短视频看到 “Chupa Chups Impossible”，有可能是：",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "珍宝珠常见主线是：原味棒棒糖、无糖系列、酸味系列、夹心/爆浆、XXL 大号、Melody Pops 等，官方常规产品里没有广泛认知的 “Impossible” 独立品类。",
+     "links": []
+    },
+    {
+     "k": "paragraph",
+     "t": "Impossible 出现在这里，通常更像是限定系列名、营销活动名、联名/挑战名，或者第三方卖家自己起的商品名，而不是珍宝珠官方长期主线。",
+     "links": []
+    }
+   ],
+   "more": 11,
+   "images": [],
+   "imagesSeen": 0
+  }
+ ]
+}
