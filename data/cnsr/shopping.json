@@ -3,16 +3,60 @@
  "label": "Shopping",
  "notionId": "3dff24c4e01f496d86b5a7fb5b3b133b",
  "window": "最近 5 个 @日期",
- "updatedAt": "2026-12-27T12:27+08:00",
+ "updatedAt": "2026-12-29T08:04+08:00",
  "counts": {
   "days": 5,
-  "lines": 32,
-  "hidden": 11,
-  "links": 8,
-  "images": 2,
+  "lines": 25,
+  "hidden": 0,
+  "links": 7,
+  "images": 3,
   "skippedSubtrees": 0
  },
  "entries": [
+  {
+   "id": "44409462-a4af-8173-b23d-ddcd331b7975",
+   "date": "2026-12-28",
+   "title": "",
+   "lines": [
+    {
+     "k": "paragraph",
+     "t": "Pocket - Take Notes In The Real World",
+     "links": [
+      {
+       "t": "Pocket - Take Notes In The Real World",
+       "href": "https://heypocket.com/?srsltid=AY6E963DDYdofTo8XLF8GriEsX4iQwzGKayK8xrXL-tlDvComsYluSaB",
+       "title": "Pocket - Take Notes In The Real World",
+       "desc": "Pocket is a small AI device that turns everything you say and hear into clear notes, action items, and search. We combine custom hardware, AI, and software to build the best note-taking experience for"
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "Nuromova N1",
+     "links": [
+      {
+       "t": "Nuromova N1",
+       "href": "https://www.nuromova.com/",
+       "title": "Nuromova N1",
+       "desc": "Train the mind that moves the body."
+      }
+     ]
+    },
+    {
+     "k": "paragraph",
+     "t": "The Ritz London（伦敦丽兹酒店） 是世界上最著名、最具标志性的五星级豪华酒店之一，位于英国伦敦的皮卡迪利街（Piccadilly",
+     "links": []
+    }
+   ],
+   "more": 0,
+   "images": [
+    {
+     "src": "data/cnsr/img/44409462a4af8177ae11e2cce1da8670.jpg",
+     "caption": ""
+    }
+   ],
+   "imagesSeen": 1
+  },
   {
    "id": "44109462-a4af-81e2-a69a-f0783e6cf432",
    "date": "2026-12-25",
@@ -57,13 +101,11 @@
     },
     {
      "k": "paragraph",
-     "t": "Scotch and Soda | Designer Apparel & Accessories",
+     "t": "scotchandsoda.com",
      "links": [
       {
-       "t": "Scotch and Soda | Designer Apparel & Accessories",
-       "href": "https://www.scotchandsoda.com/",
-       "title": "Scotch and Soda | Designer Apparel & Accessories",
-       "desc": "Discover men’s and women’s clothing from Scotch & Soda. Thoughtfully designed apparel, accessories, and denim with premium fabrics and modern style, inspired by Amsterdam."
+       "t": "scotchandsoda.com",
+       "href": "https://www.scotchandsoda.com/"
       }
      ]
     },
@@ -205,87 +247,6 @@
     }
    ],
    "imagesSeen": 1
-  },
-  {
-   "id": "43809462-a4af-81a6-8879-c1663039af41",
-   "date": "2026-12-16",
-   "title": "",
-   "lines": [
-    {
-     "k": "paragraph",
-     "t": "XTEINK | World's First Magnetic Pocket eReader",
-     "links": [
-      {
-       "t": "XTEINK | World's First Magnetic Pocket eReader",
-       "href": "https://www.xteink.com/?from=xtcloud&position=nav_logo",
-       "title": "XTEINK | World's First Magnetic Pocket eReader",
-       "desc": "Discover XTEINK: the ultimate ultra-thin, paper-like mini eReader. Lightweight, portable & easy on the eyes."
-      }
-     ]
-    },
-    {
-     "k": "paragraph",
-     "t": "Home Page | Amarelli",
-     "links": [
-      {
-       "t": "Home Page | Amarelli",
-       "href": "https://www.amarelli.it/en/",
-       "title": "Home Page | Amarelli",
-       "desc": "Our ProductsThe italian liquorice famous in the world, since 1731Discover moreA Long HistoryThe italian liquorice famous in the world, since 1731Find out more Precedente Successivo The Production A co"
-      }
-     ]
-    },
-    {
-     "k": "paragraph",
-     "t": "Angelini Design - 阿马瑞利：全新风味",
-     "links": [
-      {
-       "t": "Angelini Design - 阿马瑞利：全新风味",
-       "href": "https://www.angelinidesign.com/cn/works/amarelli-the-new-look-of-flavor",
-       "title": "Angelini Design - 阿马瑞利：全新风味",
-       "desc": "自1731年以来，阿马瑞利（Amarelli）坚持选取最优质的甘草根原料，以打造其无与伦比、令人惊艳的独家产品：这也使得该品牌成为了意大利风味和精湛工艺的象征。 香甜或浓郁，纯粹或调味，每一颗来自阿马瑞利的甘草糖都有一个属于自己的悠久故事。 如今，这一百年品牌首次尝试一次性展示旗下十种不同的产品品类，并采用了品牌所从未尝试过的特别材质进行了包装。 这一项目的核心在于如何使用纸板来替代铝制品制作糖果"
-      }
-     ]
-    },
-    {
-     "k": "paragraph",
-     "t": "把食品品牌 Impossible Foods（植物肉）和 Chupa Chups 混在一起的说法，但两者没有直接关系。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "联名/恶搞/山寨商品名；",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "快闪活动或社交媒体挑战；",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "限定口味/限定包装；",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "如果你是在电商/短视频看到 “Chupa Chups Impossible”，有可能是：",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "珍宝珠常见主线是：原味棒棒糖、无糖系列、酸味系列、夹心/爆浆、XXL 大号、Melody Pops 等，官方常规产品里没有广泛认知的 “Impossible” 独立品类。",
-     "links": []
-    },
-    {
-     "k": "paragraph",
-     "t": "Impossible 出现在这里，通常更像是限定系列名、营销活动名、联名/挑战名，或者第三方卖家自己起的商品名，而不是珍宝珠官方长期主线。",
-     "links": []
-    }
-   ],
-   "more": 11,
-   "images": [],
-   "imagesSeen": 0
   }
  ]
 }
