@@ -4,17 +4,17 @@
       "authors": "cev",
       "estFinishedAt": "2026-12-31",
       "folder": "news1",
-      "highlights": 10,
+      "highlights": 17,
       "id": "ta:Cevcwc-121626\u0000cev",
-      "lastOpen": "2026-12-29T09:30+08:00",
+      "lastOpen": "2026-12-29T09:59+08:00",
       "notes": 0,
       "originalTitle": null,
       "pages": 199,
-      "progressPct": 20.603015075376884,
+      "progressPct": 46.231155778894475,
       "series": null,
       "title": "Cevcwc-121626",
-      "totalReadPages": 30,
-      "totalReadTime": 1160
+      "totalReadPages": 65,
+      "totalReadTime": 2502
     },
     {
       "authors": "cev",
@@ -1605,17 +1605,17 @@
     "authors": "cev",
     "estFinishedAt": "2026-12-31",
     "folder": "news1",
-    "highlights": 10,
+    "highlights": 17,
     "id": "ta:Cevcwc-121626\u0000cev",
-    "lastOpen": "2026-12-29T09:30+08:00",
+    "lastOpen": "2026-12-29T09:59+08:00",
     "notes": 0,
     "originalTitle": null,
     "pages": 199,
-    "progressPct": 20.603015075376884,
+    "progressPct": 46.231155778894475,
     "series": null,
     "title": "Cevcwc-121626",
-    "totalReadPages": 30,
-    "totalReadTime": 1160
+    "totalReadPages": 65,
+    "totalReadTime": 2502
   },
   "daily": [
     {
@@ -2005,11 +2005,11 @@
     },
     {
       "d": "2026-12-29",
-      "p": 69,
-      "s": 2755
+      "p": 105,
+      "s": 4097
     }
   ],
-  "dataVersion": "4173258a209d",
+  "dataVersion": "dd41de8fe079",
   "hourly": [
     {
       "h": 0,
@@ -2049,7 +2049,7 @@
     },
     {
       "h": 9,
-      "s": 37368
+      "s": 38710
     },
     {
       "h": 10,
@@ -2127,15 +2127,15 @@
     },
     {
       "m": "2026-12",
-      "p": 2672,
-      "s": 80726
+      "p": 2708,
+      "s": 82068
     }
   ],
   "schemaVersion": 1,
   "totals": {
     "booksFinished": 2,
     "booksStarted": 100,
-    "pagesTurned": 7843,
-    "readSeconds": 226527
+    "pagesTurned": 7878,
+    "readSeconds": 227869
   }
 }
