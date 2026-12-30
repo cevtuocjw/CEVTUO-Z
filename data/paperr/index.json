@@ -2,6 +2,22 @@
   "books": [
     {
       "authors": "cev",
+      "estFinishedAt": "2026-12-31",
+      "folder": "news1",
+      "highlights": 1,
+      "id": "ta:Cev1-122926\u0000cev",
+      "lastOpen": "2026-12-30T11:03+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 79,
+      "progressPct": 53.16455696202531,
+      "series": null,
+      "title": "Cev1-122926",
+      "totalReadPages": 30,
+      "totalReadTime": 1542
+    },
+    {
+      "authors": "cev",
       "estFinishedAt": "2027-01-01",
       "folder": "news1",
       "highlights": 1,
@@ -1583,39 +1599,23 @@
       "title": "news32 (未分类 · 2026-10-02)",
       "totalReadPages": 137,
       "totalReadTime": 2394
-    },
-    {
-      "authors": "cjw",
-      "estFinishedAt": "2026-12-31",
-      "folder": null,
-      "highlights": 0,
-      "id": "ta:COUNTRY · 2026-10-04\u0000RSS Daily Digest",
-      "lastOpen": "2026-10-11T18:18+08:00",
-      "notes": 0,
-      "originalTitle": "COUNTRY · 2026-10-04",
-      "pages": 68,
-      "progressPct": 100,
-      "series": null,
-      "title": "news31 (COUNTRY · 2026-10-04)",
-      "totalReadPages": 52,
-      "totalReadTime": 958
     }
   ],
   "current": {
     "authors": "cev",
-    "estFinishedAt": "2027-01-01",
+    "estFinishedAt": "2026-12-31",
     "folder": "news1",
     "highlights": 1,
-    "id": "ta:cev3-ft🎄122426\u0000cev",
-    "lastOpen": "2026-12-30T09:43+08:00",
+    "id": "ta:Cev1-122926\u0000cev",
+    "lastOpen": "2026-12-30T11:03+08:00",
     "notes": 0,
     "originalTitle": null,
-    "pages": 285,
-    "progressPct": 38.59649122807017,
+    "pages": 79,
+    "progressPct": 53.16455696202531,
     "series": null,
-    "title": "cev3-ft🎄122426",
-    "totalReadPages": 65,
-    "totalReadTime": 3605
+    "title": "Cev1-122926",
+    "totalReadPages": 30,
+    "totalReadTime": 1542
   },
   "daily": [
     {
@@ -2010,11 +2010,11 @@
     },
     {
       "d": "2026-12-30",
-      "p": 40,
-      "s": 2055
+      "p": 72,
+      "s": 3597
     }
   ],
-  "dataVersion": "8004b2fd686a",
+  "dataVersion": "e4f0206b30a3",
   "hourly": [
     {
       "h": 0,
@@ -2054,15 +2054,15 @@
     },
     {
       "h": 9,
-      "s": 40196
+      "s": 40552
     },
     {
       "h": 10,
-      "s": 38988
+      "s": 40054
     },
     {
       "h": 11,
-      "s": 39167
+      "s": 39287
     },
     {
       "h": 12,
@@ -2132,15 +2132,15 @@
     },
     {
       "m": "2026-12",
-      "p": 2900,
-      "s": 89428
+      "p": 2932,
+      "s": 90970
     }
   ],
   "schemaVersion": 1,
   "totals": {
     "booksFinished": 2,
     "booksStarted": 100,
-    "pagesTurned": 7945,
-    "readSeconds": 233844
+    "pagesTurned": 7923,
+    "readSeconds": 234428
   }
 }
