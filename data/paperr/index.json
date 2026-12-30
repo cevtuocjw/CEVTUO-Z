@@ -2,19 +2,51 @@
   "books": [
     {
       "authors": "cev",
+      "estFinishedAt": "2027-01-01",
+      "folder": "news1",
+      "highlights": 34,
+      "id": "ta:Cevcwc122926\u0000cev",
+      "lastOpen": "2026-12-30T18:04+08:00",
+      "notes": 1,
+      "originalTitle": null,
+      "pages": 317,
+      "progressPct": 31.861198738170348,
+      "series": null,
+      "title": "Cevcwc122926",
+      "totalReadPages": 76,
+      "totalReadTime": 5306
+    },
+    {
+      "authors": "cev",
       "estFinishedAt": "2026-12-31",
       "folder": "news1",
-      "highlights": 1,
+      "highlights": 8,
+      "id": "ta:Cev2for-122826\u0000cev",
+      "lastOpen": "2026-12-30T14:28+08:00",
+      "notes": 0,
+      "originalTitle": null,
+      "pages": 95,
+      "progressPct": 100,
+      "series": null,
+      "title": "Cev2for-122826",
+      "totalReadPages": 69,
+      "totalReadTime": 3074
+    },
+    {
+      "authors": "cev",
+      "estFinishedAt": "2026-12-31",
+      "folder": "news1",
+      "highlights": 4,
       "id": "ta:Cev1-122926\u0000cev",
-      "lastOpen": "2026-12-30T11:03+08:00",
+      "lastOpen": "2026-12-30T11:31+08:00",
       "notes": 0,
       "originalTitle": null,
       "pages": 79,
-      "progressPct": 53.16455696202531,
+      "progressPct": 100,
       "series": null,
       "title": "Cev1-122926",
-      "totalReadPages": 30,
-      "totalReadTime": 1542
+      "totalReadPages": 50,
+      "totalReadTime": 2424
     },
     {
       "authors": "cev",
@@ -178,7 +210,7 @@
     },
     {
       "authors": "cev",
-      "estFinishedAt": "2027-01-01",
+      "estFinishedAt": "2026-12-31",
       "folder": null,
       "highlights": 0,
       "id": "ta:Cev2-🎄122426\u0000cev",
@@ -242,7 +274,7 @@
     },
     {
       "authors": "cev",
-      "estFinishedAt": "2027-01-02",
+      "estFinishedAt": "2027-01-01",
       "folder": null,
       "highlights": 0,
       "id": "ta:Cev3-ny121626\u0000cev",
@@ -370,7 +402,7 @@
     },
     {
       "authors": "cev",
-      "estFinishedAt": "2027-01-02",
+      "estFinishedAt": "2027-01-01",
       "folder": null,
       "highlights": 0,
       "id": "ta:waist circufermence\u0000cev",
@@ -434,7 +466,7 @@
     },
     {
       "authors": "cev",
-      "estFinishedAt": "2027-01-02",
+      "estFinishedAt": "2027-01-01",
       "folder": null,
       "highlights": 0,
       "id": "ta:Cev1-121426\u0000cev",
@@ -626,7 +658,7 @@
     },
     {
       "authors": "Elizabeth David",
-      "estFinishedAt": "2027-01-07",
+      "estFinishedAt": "2027-01-06",
       "folder": null,
       "highlights": 0,
       "id": "ta:French Provincial Cooking\u0000Elizabeth David",
@@ -738,7 +770,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2027-01-04",
+      "estFinishedAt": "2027-01-03",
       "folder": null,
       "highlights": 0,
       "id": "ta:ART＆FASHION · 2026-11-11\u0000RSS Daily Digest",
@@ -1122,7 +1154,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2027-01-05",
+      "estFinishedAt": "2027-01-04",
       "folder": null,
       "highlights": 0,
       "id": "ta:ART＆FASHION · 2026-10-30\u0000RSS Daily Digest",
@@ -1554,7 +1586,7 @@
     },
     {
       "authors": "cjw",
-      "estFinishedAt": "2027-01-06",
+      "estFinishedAt": "2027-01-05",
       "folder": null,
       "highlights": 0,
       "id": "ta:ART＆FASHION · 2026-10-10\u0000RSS Daily Digest",
@@ -1567,55 +1599,23 @@
       "title": "news33 (ART＆FASHION · 2026-10-10)",
       "totalReadPages": 1,
       "totalReadTime": 6
-    },
-    {
-      "authors": "cev",
-      "estFinishedAt": "2026-12-31",
-      "folder": null,
-      "highlights": 0,
-      "id": "ta:Cev1-1012-26\u0000cev",
-      "lastOpen": "2026-10-12T10:41+08:00",
-      "notes": 0,
-      "originalTitle": null,
-      "pages": 133,
-      "progressPct": 100,
-      "series": null,
-      "title": "Cev1-1012-26",
-      "totalReadPages": 71,
-      "totalReadTime": 1302
-    },
-    {
-      "authors": "cjw",
-      "estFinishedAt": "2027-01-01",
-      "folder": null,
-      "highlights": 0,
-      "id": "ta:未分类 · 2026-10-02\u0000RSS Daily Digest",
-      "lastOpen": "2026-10-12T10:15+08:00",
-      "notes": 0,
-      "originalTitle": "未分类 · 2026-10-02",
-      "pages": 265,
-      "progressPct": 96.60377358490567,
-      "series": null,
-      "title": "news32 (未分类 · 2026-10-02)",
-      "totalReadPages": 137,
-      "totalReadTime": 2394
     }
   ],
   "current": {
     "authors": "cev",
-    "estFinishedAt": "2026-12-31",
+    "estFinishedAt": "2027-01-01",
     "folder": "news1",
-    "highlights": 1,
-    "id": "ta:Cev1-122926\u0000cev",
-    "lastOpen": "2026-12-30T11:03+08:00",
-    "notes": 0,
+    "highlights": 34,
+    "id": "ta:Cevcwc122926\u0000cev",
+    "lastOpen": "2026-12-30T18:04+08:00",
+    "notes": 1,
     "originalTitle": null,
-    "pages": 79,
-    "progressPct": 53.16455696202531,
+    "pages": 317,
+    "progressPct": 31.861198738170348,
     "series": null,
-    "title": "Cev1-122926",
-    "totalReadPages": 30,
-    "totalReadTime": 1542
+    "title": "Cevcwc122926",
+    "totalReadPages": 76,
+    "totalReadTime": 5306
   },
   "daily": [
     {
@@ -2010,11 +2010,11 @@
     },
     {
       "d": "2026-12-30",
-      "p": 72,
-      "s": 3597
+      "p": 253,
+      "s": 12859
     }
   ],
-  "dataVersion": "e4f0206b30a3",
+  "dataVersion": "47e808b7d435",
   "hourly": [
     {
       "h": 0,
@@ -2062,31 +2062,31 @@
     },
     {
       "h": 11,
-      "s": 39287
+      "s": 41023
     },
     {
       "h": 12,
-      "s": 28846
+      "s": 29493
     },
     {
       "h": 13,
-      "s": 17369
+      "s": 18363
     },
     {
       "h": 14,
-      "s": 26075
+      "s": 28217
     },
     {
       "h": 15,
-      "s": 25118
+      "s": 26792
     },
     {
       "h": 16,
-      "s": 35527
+      "s": 36334
     },
     {
       "h": 17,
-      "s": 24259
+      "s": 25521
     },
     {
       "h": 18,
@@ -2132,15 +2132,15 @@
     },
     {
       "m": "2026-12",
-      "p": 2932,
-      "s": 90970
+      "p": 3113,
+      "s": 100232
     }
   ],
   "schemaVersion": 1,
   "totals": {
     "booksFinished": 2,
     "booksStarted": 100,
-    "pagesTurned": 7923,
-    "readSeconds": 234428
+    "pagesTurned": 7880,
+    "readSeconds": 239994
   }
 }
